@@ -64,7 +64,7 @@ const config: Config = {
     },
     navbar: {
       title: 'Vali-Valid',
-      logo: {alt: 'Vali-Valid logo', src: 'img/logo.svg'},
+      logo: {alt: 'Vali-Valid logo', src: 'img/logo.png'},
       items: [
         {to: '/docs/getting-started', label: 'Docs', position: 'left'},
         {to: '/docs/examples', label: 'Examples', position: 'left'},

@@ -54,8 +54,9 @@ user in-session, per `superpowers:brainstorming`'s architectural path).
 - Scaffold with `npx create-docusaurus@latest . classic --typescript` inside
   `Vali-Valid-Docs` (already cloned, empty except `.git`).
 - `docusaurus.config.ts`: site title "Vali-Valid", tagline "Schema validation for TypeScript —
-  React, Vue, Svelte, Angular & 6 server frameworks", `url` placeholder
-  `https://vali-valid-docs.netlify.app`, `favicon`, dark-mode-default theme config (`colorMode:
+  React, Vue, Svelte, Angular & 6 server frameworks", `url`
+  `https://vali-valid-docs.netlify.app` (confirmed — this is the live Netlify site this repo
+  deploys to), `favicon`, dark-mode-default theme config (`colorMode:
   { defaultMode: 'dark', respectPrefersColorScheme: true }` — matches the reference site's dark
   terminal aesthetic), `i18n: { defaultLocale: 'en', locales: ['en', 'es'] }`.
   - `markdown.mermaid` NOT enabled — no project rule needs it here, keep deps minimal.

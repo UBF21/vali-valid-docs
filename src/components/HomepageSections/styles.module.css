@@ -175,13 +175,30 @@
   text-decoration: none;
   color: inherit;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+.quickstartCard:global(.revealed), .exploreCard:global(.revealed), .featureCard:global(.revealed) {
+  animation: fadeInUp 0.5s ease both;
 }
 .quickstartCard:hover, .exploreCard:hover, .featureCard:hover {
   transform: translateY(-4px);
   border-color: var(--ifm-color-emphasis-500);
   box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.25);
 }
-.stepBadge {
+/* Scroll-reveal stagger, same cadence as the Hero's load-time fadeInUp.
+   (.revealed is set via DOM API, not CSS-modules-scoped — hence :global().) */
+.quickstartGrid > *:nth-child(1):global(.revealed), .exploreGrid > *:nth-child(1):global(.revealed), .featureGrid > *:nth-child(1):global(.revealed) { animation-delay: 0.05s; }
+.quickstartGrid > *:nth-child(2):global(.revealed), .exploreGrid > *:nth-child(2):global(.revealed), .featureGrid > *:nth-child(2):global(.revealed) { animation-delay: 0.1s; }
+.quickstartGrid > *:nth-child(3):global(.revealed), .exploreGrid > *:nth-child(3):global(.revealed), .featureGrid > *:nth-child(3):global(.revealed) { animation-delay: 0.15s; }
+.exploreGrid > *:nth-child(4):global(.revealed), .featureGrid > *:nth-child(4):global(.revealed) { animation-delay: 0.2s; }
+.exploreGrid > *:nth-child(5):global(.revealed), .featureGrid > *:nth-child(5):global(.revealed) { animation-delay: 0.25s; }
+.exploreGrid > *:nth-child(6):global(.revealed), .featureGrid > *:nth-child(6):global(.revealed) { animation-delay: 0.3s; }
+.featureGrid > *:nth-child(7):global(.revealed) { animation-delay: 0.35s; }
+.featureGrid > *:nth-child(8):global(.revealed) { animation-delay: 0.4s; }
+.featureGrid > *:nth-child(9):global(.revealed) { animation-delay: 0.45s; }
+.featureGrid > *:nth-child(10):global(.revealed) { animation-delay: 0.5s; }
+.stepBadge, .featureBadge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -199,7 +216,6 @@
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1rem;
 }
-.featureNumber { color: var(--ifm-color-emphasis-500); font-family: var(--ifm-font-family-monospace); }
 .finalCta {
   text-align: center;
   padding: 4rem 2rem;
@@ -227,6 +243,41 @@
 .fadeInUp > *:nth-child(6) { animation-delay: 0.3s; }
 @media (prefers-reduced-motion: reduce) {
   .fadeInUp, .fadeInUp > * { animation: none; }
+  .quickstartCard, .exploreCard, .featureCard {
+    opacity: 1;
+    transform: none;
+  }
+  .quickstartCard:global(.revealed), .exploreCard:global(.revealed), .featureCard:global(.revealed) {
+    animation: none;
+  }
+}
+
+/* Dark-mode hero ambient glow — slow, subtle pulse so the hero reads as "alive"
+   even when nothing is being hovered. Reduced-motion gets the static glow. */
+@keyframes heroGlowPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+:global(html[data-theme='dark']) .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.22), transparent 45%);
+  animation: heroGlowPulse 10s ease-in-out infinite;
+}
+.hero { position: relative; }
+.hero > * { position: relative; z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  :global(html[data-theme='dark']) .hero::before { animation: none; }
+}
+
+/* Dark-mode card hover — adds a soft cyan glow on top of the existing lift,
+   so hovering reads as more premium than a flat reference-site hover state. */
+:global(html[data-theme='dark']) .quickstartCard:hover,
+:global(html[data-theme='dark']) .exploreCard:hover,
+:global(html[data-theme='dark']) .featureCard:hover {
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(34, 211, 238, 0.15);
 }
 
 /* Light-mode overrides — Hero hardcodes a dark "terminal" palette above;
@@ -267,4 +318,20 @@
 :global(html[data-theme='light']) .errorCallout {
   background: #fdeef1;
   color: #9c3a51;
+}
+
+/* Light-mode card depth — these rendered as flat white boxes with a thin gray
+   border and no shadow at all. Off-white background + color-tinted shadow
+   gives them the same sense of depth the dark theme already has. */
+:global(html[data-theme='light']) .quickstartCard,
+:global(html[data-theme='light']) .exploreCard,
+:global(html[data-theme='light']) .featureCard {
+  background: #fafbfe;
+  box-shadow: 0 4px 16px rgba(34, 211, 238, 0.08), 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+:global(html[data-theme='light']) .quickstartCard:hover,
+:global(html[data-theme='light']) .exploreCard:hover,
+:global(html[data-theme='light']) .featureCard:hover {
+  border-color: rgba(34, 211, 238, 0.35);
+  box-shadow: 0 10px 28px rgba(34, 211, 238, 0.14), 0 2px 6px rgba(15, 23, 42, 0.08);
 }

@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import CodeBlock from '@theme/CodeBlock';
 import styles from './styles.module.css';
+import useScrollReveal from './useScrollReveal';
 
 const STEPS = [
   {
@@ -24,10 +25,11 @@ const STEPS = [
 ];
 
 export default function QuickstartSteps(): ReactNode {
+  const gridRef = useScrollReveal<HTMLDivElement>(styles.quickstartCard);
   return (
     <section className={styles.quickstartSection}>
       <h2 className={styles.sectionTitle}>Up and running in 3 steps</h2>
-      <div className={styles.quickstartGrid}>
+      <div className={styles.quickstartGrid} ref={gridRef}>
         {STEPS.map((s) => (
           <div key={s.n} className={styles.quickstartCard}>
             <div className={styles.stepBadge}>{s.n}</div>

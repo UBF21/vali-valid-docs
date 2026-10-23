@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import styles from './styles.module.css';
+import useScrollReveal from './useScrollReveal';
 
 const FEATURES = [
   { n: 1, title: 'Severity', body: 'Non-blocking warnings live alongside blocking errors, from the same parse call.' },
@@ -15,12 +16,13 @@ const FEATURES = [
 ];
 
 export default function FeatureGrid(): ReactNode {
+  const gridRef = useScrollReveal<HTMLDivElement>(styles.featureCard);
   return (
     <section className={styles.featureSection}>
-      <div className={styles.featureGrid}>
+      <div className={styles.featureGrid} ref={gridRef}>
         {FEATURES.map((f) => (
           <div key={f.n} className={styles.featureCard}>
-            <span className={styles.featureNumber}>{String(f.n).padStart(2, '0')}</span>
+            <span className={styles.featureBadge}>{String(f.n).padStart(2, '0')}</span>
             <h3>{f.title}</h3>
             <p>{f.body}</p>
           </div>

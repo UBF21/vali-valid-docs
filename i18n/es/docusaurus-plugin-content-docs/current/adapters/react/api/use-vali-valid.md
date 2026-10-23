@@ -24,9 +24,9 @@ function useValiValid<S extends Shape>(
 | `debounceMs` | `number` | `0` | Retraso de debounce (ms) antes de correr un validador asíncrono, para campos que tienen su propia regla asíncrona. Los campos sin regla asíncrona propia en un schema por lo demás asíncrono siguen validándose sin retraso artificial. |
 | `criteriaMode` | `'all' \| 'firstError'` | `'all'` | `'all'` devuelve todas las reglas que fallan por campo como `string[]`; `'firstError'` se detiene en la primera regla que falla. |
 | `locale` | `string` | locale global | Override de locale por instancia (p. ej. `'en'`, `'es'`, `'pt'`, `'fr'`, `'de'`). No muta el locale global de `vali-valid`. |
-| `ruleSets` | `string[]` | `undefined` (corren todos los checks etiquetados) | Limita la validación a los checks etiquetados con uno de estos valores de `ruleSet` vía la opción `{ ruleSet: '...' }` de `.refine()`/`.superRefine()`. Los checks sin etiqueta siempre corren. **Solo de construcción** — ver [rulesets-wizards.md](/docs/adapters/react/guides/rulesets-wizards). |
+| `ruleSets` | `string[]` | `undefined` (corren todos los checks etiquetados) | Limita la validación a los checks etiquetados con uno de estos valores de `ruleSet` vía la opción `{ ruleSet: '...' }` de `.refine()`/`.superRefine()`. Los checks sin etiqueta siempre corren. **Solo de construcción** — ver [RuleSets para wizards de varios pasos](/docs/adapters/react/guides/rulesets-wizards). |
 | `validateOnMount` | `boolean` | `false` | Corre la validación completa (`validate()`) una vez, inmediatamente al montar. |
-| `asyncTimeout` | `number` | `10000` | Tiempo límite (ms) para un validador asíncrono. Un validador que lo excede se trata como rechazado — el estado de error existente del campo se deja sin tocar (ver [async-validation.md](/docs/adapters/react/guides/async-validation)). |
+| `asyncTimeout` | `number` | `10000` | Tiempo límite (ms) para un validador asíncrono. Un validador que lo excede se trata como rechazado — el estado de error existente del campo se deja sin tocar (ver [Validación asíncrona](/docs/adapters/react/guides/async-validation)). |
 
 ## Valor de retorno (`UseValiValidReturn<T>`)
 

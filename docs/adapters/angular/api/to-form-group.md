@@ -29,7 +29,7 @@ function toFormGroup<S extends Shape, T = ObjectSchema<S>['_output']>(
   isolation (the common case), **or** no per-control validator at all for a `.when()`/
   `superRefine`-carrying field — those are owned exclusively by one shared validator attached at
   the `FormGroup` (or nested `FormGroup`/`FormArray`) level instead. See
-  [architecture.md](/docs/adapters/angular/guides/architecture) for why this split exists
+  [Architecture: bridge functions, not a form-state library](/docs/adapters/angular/guides/architecture) for why this split exists
   and exactly which fields land in which bucket.
 - That shared group-level validator is attached **only if** at least one field actually needs it
   (`groupOwnedPaths.size > 0`) or the object schema itself carries its own check
@@ -55,7 +55,7 @@ interface ToFormGroupOptions<T = any> {
 | `initial` | `Partial<T>` | `{}` | Explicit initial values, keyed by field. Wins over a field's own `.default()`. |
 | `criteriaMode` | `'first' \| 'all'` | engine default | Forwarded as-is to every `schema.safeParse()`/`safeParseAsync()` call this function's validators make. |
 | `locale` | `Locale` (`'en'\|'es'\|'pt'\|'fr'\|'de'`) | global `setLocale()` value | Locale used for this form's error messages, independent of the app-wide global locale. |
-| `ruleSets` | `string[]` | all checks run | Restricts `.refine()`/`.superRefine()` checks tagged with a matching `{ ruleSet: '...' }` (untagged checks always run). Forwarded to every validator this function builds — plain per-field, container, and the shared group validator alike. See [rulesets-wizards.md](/docs/adapters/angular/guides/rulesets-wizards). |
+| `ruleSets` | `string[]` | all checks run | Restricts `.refine()`/`.superRefine()` checks tagged with a matching `{ ruleSet: '...' }` (untagged checks always run). Forwarded to every validator this function builds — plain per-field, container, and the shared group validator alike. See [RuleSets & multi-step wizards](/docs/adapters/angular/guides/rulesets-wizards). |
 
 ## Example
 
@@ -89,5 +89,5 @@ form.get('address.zip');                   // FormControl
 form.get('contacts.0.name')!.value;        // 'Ana'
 ```
 
-See [nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays) for
+See [Nested forms and arrays](/docs/adapters/angular/guides/nested-forms-and-arrays) for
 the full nested-forms guide, including the known `.when()`-inside-array-item limitation.

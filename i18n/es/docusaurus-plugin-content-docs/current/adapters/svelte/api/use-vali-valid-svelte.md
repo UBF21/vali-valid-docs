@@ -11,7 +11,7 @@ import { useValiValid } from 'vali-valid-svelte/svelte5';
 
 Punto de entrada basado en runas de Svelte 5. Requiere un bundler compatible con runas
 (SvelteKit o Vite + `@sveltejs/vite-plugin-svelte`). Para el punto de entrada basado en stores
-(Svelte 3/4/5-legacy), ver [create-vali-valid.md](/docs/adapters/svelte/api/create-vali-valid).
+(Svelte 3/4/5-legacy), ver [Referencia de API — createValiValid](/docs/adapters/svelte/api/create-vali-valid).
 
 ```ts
 function useValiValid<S extends Shape>(
@@ -26,7 +26,7 @@ Debe llamarse dentro del setup de un componente (nivel superior del script de un
 ## Opciones
 
 Idénticas a las opciones de `createValiValid` — ver la
-[tabla de opciones en create-vali-valid.md](/docs/adapters/svelte/api/create-vali-valid#opciones). `UseValiValidOptions<S>`
+[tabla de opciones en Referencia de API — createValiValid](/docs/adapters/svelte/api/create-vali-valid#opciones). `UseValiValidOptions<S>`
 y `CreateValiValidOptions<S>` son la misma forma (`FormCoreOptions<S>`).
 
 | Opción | Tipo | Default |
@@ -45,7 +45,7 @@ y `CreateValiValidOptions<S>` son la misma forma (`FormCoreOptions<S>`).
 ## Valor de retorno
 
 **Nunca desestructures este valor de retorno** — ver
-[stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes). Cada propiedad de estado de abajo es
+[Stores vs. runas](/docs/adapters/svelte/guides/stores-vs-runes). Cada propiedad de estado de abajo es
 un accessor `get` respaldado por un snapshot `$state` compartido; leelas directamente del objeto
 devuelto (`vvForm.form`, no `const { form } = vvForm`).
 
@@ -86,7 +86,7 @@ type FormErrors<T> = { [K in keyof T]?: string[] | null };
 type FormWarnings<T> = { [K in keyof T]?: string[] };
 ```
 
-Ver [warnings.md](/docs/adapters/svelte/guides/warnings) para la diferencia semántica entre ambas formas.
+Ver [Warnings](/docs/adapters/svelte/guides/warnings) para la diferencia semántica entre ambas formas.
 
 ## Nota sobre type-checking
 

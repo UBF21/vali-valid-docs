@@ -28,7 +28,7 @@ validateArrayItem(schema, 'tags', 'ok');  // null — item válido
 Nota lo que deliberadamente **no** se chequea acá: `arrayUnique()` y el propio `.min(1)` del
 array no son evaluados por `validateArrayItem()` — esos solo tienen sentido contra el array ya
 confirmado, y ya están cubiertos en vivo por el validador de contenedor propio del array (ver
-[nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays)) una vez que el item se agrega
+[Formularios y arrays anidados](/docs/adapters/angular/guides/nested-forms-and-arrays)) una vez que el item se agrega
 efectivamente.
 
 ## Ejemplo: un input de "agregar tag"

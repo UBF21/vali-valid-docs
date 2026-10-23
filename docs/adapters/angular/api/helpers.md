@@ -23,7 +23,7 @@ validated result — never the raw, loosely-typed `form.value`. Uses `form.getRa
 - **Pass the same `options` (especially `ruleSets`) given to `toFormGroup()` for this form** —
   otherwise this re-validates with every check unconditionally, which can resurface a check a
   multi-step wizard deliberately excluded from its inline validation. See
-  [rulesets-wizards.md](/docs/adapters/angular/guides/rulesets-wizards).
+  [RuleSets & multi-step wizards](/docs/adapters/angular/guides/rulesets-wizards).
 - Throws if `schema._hasAsync` — this function is sync-only by design; call
   `schema.safeParseAsync(form.getRawValue())` directly instead for an async-wide schema.
 - Normalizes a top-level field's raw `null` back to `undefined` before parsing, but **only** when
@@ -60,7 +60,7 @@ function getFieldWarningsAsync<S extends Shape>(/* same params */): Promise<stri
 Re-parses `{ ...allData, [field]: value }` against `schema` and returns only `field`'s
 non-blocking (`'warning'`/`'info'`-severity) messages — never its blocking errors. Standalone
 because Angular's `ValidatorFn`/`.errors` has no non-blocking concept (see
-[warnings.md](/docs/adapters/angular/guides/warnings)). Returns `[]`, never `null`, when the
+[Non-blocking warnings](/docs/adapters/angular/guides/warnings)). Returns `[]`, never `null`, when the
 field has no warnings, so callers can unconditionally render the result.
 
 ```ts
@@ -109,7 +109,7 @@ Validates one array element against `field`'s **item** schema in isolation — e
 on an "add tag" input before it's pushed into the `FormArray` — without re-running the whole
 array's own checks (`.min()`/`.max()`/`.arrayUnique()`/etc.), which only make sense once the item
 is actually in the array. Throws if `field` isn't a `vv.array()` field on `schema`. See
-[array-fields.md](/docs/adapters/angular/guides/array-fields).
+[Array fields: live item validation before committing](/docs/adapters/angular/guides/array-fields).
 
 ---
 

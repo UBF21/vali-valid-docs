@@ -21,7 +21,7 @@ additionally requires Svelte 5 with a runes-aware bundler (SvelteKit or Vite +
   `'vali-valid-svelte/svelte5'`.
 - Svelte 3/4, or Svelte 5 without runes → `createValiValid` from `'vali-valid-svelte'`.
 
-See [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes) for the full comparison.
+See [Stores vs. runes](/docs/adapters/svelte/guides/stores-vs-runes) for the full comparison.
 
 ## Define a schema
 
@@ -93,12 +93,12 @@ template, or `get(form)` in script code.
 
 `useValiValid()` returns one object with reactive `get` properties. Read directly off it
 (`vvForm.form`, `vvForm.errors`) — **never destructure it**, or the template stops updating
-silently (see [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes)).
+silently (see [Stores vs. runes](/docs/adapters/svelte/guides/stores-vs-runes)).
 
 ## Next
 
-- [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes) — the reactivity difference in depth
-- [async-validation.md](/docs/adapters/svelte/guides/async-validation) — server-side checks with debounce
-- [rulesets-wizards.md](/docs/adapters/svelte/guides/rulesets-wizards) — multi-step forms
+- [Stores vs. runes](/docs/adapters/svelte/guides/stores-vs-runes) — the reactivity difference in depth
+- [Async validation](/docs/adapters/svelte/guides/async-validation) — server-side checks with debounce
+- [RuleSets for multi-step wizards](/docs/adapters/svelte/guides/rulesets-wizards) — multi-step forms
 - Full API: [create-vali-valid](/docs/adapters/svelte/api/create-vali-valid) ·
   [use-vali-valid-svelte](/docs/adapters/svelte/api/use-vali-valid-svelte)

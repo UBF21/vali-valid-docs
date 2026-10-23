@@ -10,7 +10,7 @@ import { createValiValid } from 'vali-valid-svelte';
 ```
 
 Svelte-store-based entry point. Works with Svelte 3, 4, and 5 (legacy/store mode). For the
-Svelte 5 runes entry point, see [use-vali-valid-svelte.md](/docs/adapters/svelte/api/use-vali-valid-svelte).
+Svelte 5 runes entry point, see [API reference — useValiValid](/docs/adapters/svelte/api/use-vali-valid-svelte).
 
 ```ts
 function createValiValid<S extends Shape>(
@@ -31,7 +31,7 @@ function createValiValid<S extends Shape>(
 | `locale` | `string` | global locale | Per-instance locale override (`'en'`, `'es'`, `'pt'`, `'fr'`, `'de'`). Does not mutate the global default. |
 | `validateOnMount` | `boolean` | `false` | Run full validation once, right after construction. |
 | `asyncTimeout` | `number` | `10000` | Timeout (ms) for async validators. A validator that doesn't resolve in time is treated as rejected. |
-| `ruleSets` | `string[]` | all tagged checks run | Restricts which `{ ruleSet: '...' }`-tagged `.refine()`/`.superRefine()`/`.check()` calls run. Untagged checks always run. Read once at construction — not reactive (see [rulesets-wizards.md](/docs/adapters/svelte/guides/rulesets-wizards)). |
+| `ruleSets` | `string[]` | all tagged checks run | Restricts which `{ ruleSet: '...' }`-tagged `.refine()`/`.superRefine()`/`.check()` calls run. Untagged checks always run. Read once at construction — not reactive (see [RuleSets for multi-step wizards](/docs/adapters/svelte/guides/rulesets-wizards)). |
 
 ## Return value
 
@@ -74,4 +74,4 @@ type FormErrors<T> = { [K in keyof T]?: string[] | null };
 type FormWarnings<T> = { [K in keyof T]?: string[] };
 ```
 
-See [warnings.md](/docs/adapters/svelte/guides/warnings) for the semantic difference between the two shapes.
+See [Warnings](/docs/adapters/svelte/guides/warnings) for the semantic difference between the two shapes.

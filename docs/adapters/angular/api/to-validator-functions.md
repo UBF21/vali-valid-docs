@@ -78,7 +78,7 @@ control via `control.setErrors()`. A root-level `.refine()` error (no field path
   to via `setErrors()` — every control whose path isn't in the set is left untouched. This is how
   `toFormGroup()` stops its group validator from ever overwriting a field that already has its
   own independent per-field validator (see
-  [architecture.md](/docs/adapters/angular/guides/architecture)). Omit it for the original
+  [Architecture: bridge functions, not a form-state library](/docs/adapters/angular/guides/architecture)). Omit it for the original
   full-distribution behavior (every standalone direct use of this function).
 
 ```ts

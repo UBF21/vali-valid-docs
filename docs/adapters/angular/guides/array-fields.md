@@ -28,7 +28,7 @@ validateArrayItem(schema, 'tags', 'ok');  // null — valid item
 Note what's deliberately **not** checked here: `arrayUnique()` and the array's own `.min(1)` are
 not evaluated by `validateArrayItem()` — those only make sense against the committed array, and
 are already covered live by the array's own container validator (see
-[nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays)) once the item is actually pushed in.
+[Nested forms and arrays](/docs/adapters/angular/guides/nested-forms-and-arrays)) once the item is actually pushed in.
 
 ## Example: an "add tag" input
 

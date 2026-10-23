@@ -24,9 +24,9 @@ function useValiValid<S extends Shape>(
 | `debounceMs` | `number` | `0` | Debounce delay (ms) before an async validator runs, for fields that have an async rule of their own. Fields without their own async rule in an otherwise-async schema still validate with no artificial delay. |
 | `criteriaMode` | `'all' \| 'firstError'` | `'all'` | `'all'` returns every failing rule per field as `string[]`; `'firstError'` stops at the first failing rule. |
 | `locale` | `string` | global locale | Per-instance locale override (e.g. `'en'`, `'es'`, `'pt'`, `'fr'`, `'de'`). Does not mutate the global `vali-valid` locale. |
-| `ruleSets` | `string[]` | `undefined` (all tagged checks run) | Restricts validation to checks tagged with one of these `ruleSet` values via `.refine()`'s/`.superRefine()`'s `{ ruleSet: '...' }` option. Untagged checks always run. **Construction-time only** — see [rulesets-wizards.md](/docs/adapters/react/guides/rulesets-wizards). |
+| `ruleSets` | `string[]` | `undefined` (all tagged checks run) | Restricts validation to checks tagged with one of these `ruleSet` values via `.refine()`'s/`.superRefine()`'s `{ ruleSet: '...' }` option. Untagged checks always run. **Construction-time only** — see [RuleSets for multi-step wizards](/docs/adapters/react/guides/rulesets-wizards). |
 | `validateOnMount` | `boolean` | `false` | Run full validation (`validate()`) once, immediately on mount. |
-| `asyncTimeout` | `number` | `10000` | Timeout (ms) for an async validator. A validator that exceeds this is treated as rejected — the field's existing error state is left untouched (see [async-validation.md](/docs/adapters/react/guides/async-validation)). |
+| `asyncTimeout` | `number` | `10000` | Timeout (ms) for an async validator. A validator that exceeds this is treated as rejected — the field's existing error state is left untouched (see [Async validation](/docs/adapters/react/guides/async-validation)). |
 
 ## Return value (`UseValiValidReturn<T>`)
 

@@ -30,7 +30,7 @@ function toFormGroup<S extends Shape, T = ObjectSchema<S>['_output']>(
   aislamiento (el caso común), **o** ningún validador por control para un campo `.when()`/con
   `superRefine` — esos son propiedad exclusiva de un único validador compartido conectado a nivel
   de `FormGroup` (o `FormGroup`/`FormArray` anidado). Ver
-  [architecture.md](/docs/adapters/angular/guides/architecture) para por qué existe esta
+  [Arquitectura: funciones puente, no una librería de estado de formulario](/docs/adapters/angular/guides/architecture) para por qué existe esta
   separación y exactamente qué campos caen en cada grupo.
 - Ese validador de grupo compartido se conecta **solo si** al menos un campo realmente lo
   necesita (`groupOwnedPaths.size > 0`) o el propio schema de objeto lleva su propio check
@@ -57,7 +57,7 @@ interface ToFormGroupOptions<T = any> {
 | `initial` | `Partial<T>` | `{}` | Valores iniciales explícitos, por campo. Tiene prioridad sobre el propio `.default()` del campo. |
 | `criteriaMode` | `'first' \| 'all'` | default del engine | Reenviado tal cual a cada llamada `schema.safeParse()`/`safeParseAsync()` que hagan los validadores de esta función. |
 | `locale` | `Locale` (`'en'\|'es'\|'pt'\|'fr'\|'de'`) | valor global de `setLocale()` | Locale usado para los mensajes de error de este formulario, independiente del locale global de la app. |
-| `ruleSets` | `string[]` | corren todos los checks | Restringe los checks `.refine()`/`.superRefine()` etiquetados con un `{ ruleSet: '...' }` coincidente (los checks sin etiquetar siempre corren). Reenviado a todos los validadores que construye esta función — por campo, de contenedor y el validador de grupo compartido por igual. Ver [rulesets-wizards.md](/docs/adapters/angular/guides/rulesets-wizards). |
+| `ruleSets` | `string[]` | corren todos los checks | Restringe los checks `.refine()`/`.superRefine()` etiquetados con un `{ ruleSet: '...' }` coincidente (los checks sin etiquetar siempre corren). Reenviado a todos los validadores que construye esta función — por campo, de contenedor y el validador de grupo compartido por igual. Ver [RuleSets y wizards multi-paso](/docs/adapters/angular/guides/rulesets-wizards). |
 
 ## Ejemplo
 
@@ -91,6 +91,6 @@ form.get('address.zip');                   // FormControl
 form.get('contacts.0.name')!.value;        // 'Ana'
 ```
 
-Ver [nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays)
+Ver [Formularios y arrays anidados](/docs/adapters/angular/guides/nested-forms-and-arrays)
 para la guía completa de formularios anidados, incluida la limitación conocida de `.when()`
 dentro de un item de array.

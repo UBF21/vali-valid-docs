@@ -80,7 +80,7 @@ removeContact(index: number): void {
 ```
 
 For live per-item validation *before* committing a new item to the array (e.g. an "add tag"
-input), see [array-fields.md](/docs/adapters/angular/guides/array-fields)'s `validateArrayItem()` instead of pushing a
+input), see [Array fields: live item validation before committing](/docs/adapters/angular/guides/array-fields)'s `validateArrayItem()` instead of pushing a
 half-typed value straight into the `FormArray`.
 
 ## Own container checks: `.min()`, `.max()`, `.refine()` on the container itself
@@ -102,7 +102,7 @@ const schema = vv.object({
 and `range`'s own `.refine()` check both show up live, as `form.get('tags')!.errors`/
 `form.get('range')!.errors`, without re-running on every keystroke in an unrelated field. This is
 only possible because these checks are provably context-free (no `.when()`/`.superRefine()`
-anywhere on the container) — see [architecture.md](/docs/adapters/angular/guides/architecture) for the full per-field vs.
+anywhere on the container) — see [Architecture: bridge functions, not a form-state library](/docs/adapters/angular/guides/architecture) for the full per-field vs.
 group-level split.
 
 ## Cross-field checks still see the whole tree
@@ -126,5 +126,5 @@ const schema = vv.object({
 check inside a dynamically-sized array element can't be given a fixed, static Angular dot-path
 ahead of time (the array's length, and therefore each item's index, can change at runtime). Those
 specific fields fall back to the array's own container validator instead of getting the
-precise per-field/group-level split described in [architecture.md](/docs/adapters/angular/guides/architecture). This is a
+precise per-field/group-level split described in [Architecture: bridge functions, not a form-state library](/docs/adapters/angular/guides/architecture). This is a
 known, documented limitation — not a bug.

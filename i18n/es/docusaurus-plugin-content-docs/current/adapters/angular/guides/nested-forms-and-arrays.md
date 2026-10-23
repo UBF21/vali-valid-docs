@@ -80,7 +80,7 @@ removeContact(index: number): void {
 ```
 
 Para validación en vivo de un item *antes* de agregarlo al array (p. ej. un input de "agregar
-tag"), ver [array-fields.md](/docs/adapters/angular/guides/array-fields) y `validateArrayItem()` en vez de empujar un
+tag"), ver [Campos de array: validación de item en vivo antes de agregarlo](/docs/adapters/angular/guides/array-fields) y `validateArrayItem()` en vez de empujar un
 valor a medio escribir directamente al `FormArray`.
 
 ## Checks propios del contenedor: `.min()`, `.max()`, `.refine()` sobre el contenedor mismo
@@ -103,7 +103,7 @@ const schema = vv.object({
 `form.get('tags')!.errors`/`form.get('range')!.errors`, sin volver a correr en cada tecla
 presionada en un campo no relacionado. Esto solo es posible porque estos checks son
 comprobadamente libres de contexto (sin `.when()`/`.superRefine()` en ningún lado del
-contenedor) — ver [architecture.md](/docs/adapters/angular/guides/architecture) para la separación completa entre
+contenedor) — ver [Arquitectura: funciones puente, no una librería de estado de formulario](/docs/adapters/angular/guides/architecture) para la separación completa entre
 validador por campo y validador de grupo.
 
 ## Los checks cross-field siguen viendo todo el árbol
@@ -128,5 +128,5 @@ check `.when()` dentro de un elemento de array de tamaño dinámico no puede rec
 fijo y estático de Angular de antemano (la longitud del array, y por lo tanto el índice de cada
 item, puede cambiar en runtime). Esos campos específicos recurren al validador de contenedor
 propio del array en vez de obtener la separación precisa entre validador por campo/de grupo
-descrita en [architecture.md](/docs/adapters/angular/guides/architecture). Es una limitación conocida y documentada — no
+descrita en [Arquitectura: funciones puente, no una librería de estado de formulario](/docs/adapters/angular/guides/architecture). Es una limitación conocida y documentada — no
 un bug.

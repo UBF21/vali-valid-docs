@@ -21,7 +21,7 @@ npm install vali-valid-svelte vali-valid
   `'vali-valid-svelte/svelte5'`.
 - Svelte 3/4, o Svelte 5 sin runas → `createValiValid` desde `'vali-valid-svelte'`.
 
-Ver [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes) para la comparación completa.
+Ver [Stores vs. runas](/docs/adapters/svelte/guides/stores-vs-runes) para la comparación completa.
 
 ## Definí un esquema
 
@@ -93,12 +93,12 @@ template, o con `get(form)` en código de script.
 
 `useValiValid()` devuelve un solo objeto con propiedades `get` reactivas. Leé directamente de ahí
 (`vvForm.form`, `vvForm.errors`) — **nunca lo desestructures**, o el template deja de actualizarse
-en silencio (ver [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes)).
+en silencio (ver [Stores vs. runas](/docs/adapters/svelte/guides/stores-vs-runes)).
 
 ## Siguiente
 
-- [stores-vs-runes.md](/docs/adapters/svelte/guides/stores-vs-runes) — la diferencia de reactividad en profundidad
-- [async-validation.md](/docs/adapters/svelte/guides/async-validation) — checks del lado del servidor con debounce
-- [rulesets-wizards.md](/docs/adapters/svelte/guides/rulesets-wizards) — formularios multi-paso
+- [Stores vs. runas](/docs/adapters/svelte/guides/stores-vs-runes) — la diferencia de reactividad en profundidad
+- [Validación async](/docs/adapters/svelte/guides/async-validation) — checks del lado del servidor con debounce
+- [RuleSets para wizards multi-paso](/docs/adapters/svelte/guides/rulesets-wizards) — formularios multi-paso
 - API completa: [create-vali-valid](/docs/adapters/svelte/api/create-vali-valid) ·
   [use-vali-valid-svelte](/docs/adapters/svelte/api/use-vali-valid-svelte)

@@ -109,5 +109,5 @@ const { form, errors, handleChange, handleSubmit } = useValiValid({
 });
 ```
 
-Siguiente: [async-validation.md](/docs/adapters/vue/guides/async-validation) para chequeos del lado del servidor como
+Siguiente: [Validación async](/docs/adapters/vue/guides/async-validation) para chequeos del lado del servidor como
 "¿este username ya está tomado?".

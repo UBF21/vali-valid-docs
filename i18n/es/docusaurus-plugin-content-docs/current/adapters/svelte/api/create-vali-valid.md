@@ -11,7 +11,7 @@ import { createValiValid } from 'vali-valid-svelte';
 
 Punto de entrada basado en stores de Svelte. Funciona con Svelte 3, 4 y 5 (modo legacy/stores).
 Para el punto de entrada de runas de Svelte 5, ver
-[use-vali-valid-svelte.md](/docs/adapters/svelte/api/use-vali-valid-svelte).
+[Referencia de API — useValiValid](/docs/adapters/svelte/api/use-vali-valid-svelte).
 
 ```ts
 function createValiValid<S extends Shape>(
@@ -32,7 +32,7 @@ function createValiValid<S extends Shape>(
 | `locale` | `string` | locale global | Override de locale por instancia (`'en'`, `'es'`, `'pt'`, `'fr'`, `'de'`). No muta el default global. |
 | `validateOnMount` | `boolean` | `false` | Corre la validación completa una vez, justo después de construir. |
 | `asyncTimeout` | `number` | `10000` | Timeout (ms) para validadores async. Un validador que no resuelve a tiempo se trata como rechazado. |
-| `ruleSets` | `string[]` | corren todos los checks etiquetados | Restringe qué llamadas `.refine()`/`.superRefine()`/`.check()` etiquetadas con `{ ruleSet: '...' }` corren. Los checks sin etiqueta siempre corren. Se lee una sola vez al construir — no es reactiva (ver [rulesets-wizards.md](/docs/adapters/svelte/guides/rulesets-wizards)). |
+| `ruleSets` | `string[]` | corren todos los checks etiquetados | Restringe qué llamadas `.refine()`/`.superRefine()`/`.check()` etiquetadas con `{ ruleSet: '...' }` corren. Los checks sin etiqueta siempre corren. Se lee una sola vez al construir — no es reactiva (ver [RuleSets para wizards multi-paso](/docs/adapters/svelte/guides/rulesets-wizards)). |
 
 ## Valor de retorno
 
@@ -75,4 +75,4 @@ type FormErrors<T> = { [K in keyof T]?: string[] | null };
 type FormWarnings<T> = { [K in keyof T]?: string[] };
 ```
 
-Ver [warnings.md](/docs/adapters/svelte/guides/warnings) para la diferencia semántica entre ambas formas.
+Ver [Warnings](/docs/adapters/svelte/guides/warnings) para la diferencia semántica entre ambas formas.

@@ -72,7 +72,7 @@ nested objects (a `.when()` field three levels deep in nested `vv.object()`s is 
 detected) but deliberately does **not** recurse into `vv.array()` items — a `.when()` check inside
 a dynamically-sized array element can't be given a static Angular dot-path ahead of time. Those
 specific fields fall back to the array's own container validator instead; see
-[nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays).
+[Nested forms and arrays](/docs/adapters/angular/guides/nested-forms-and-arrays).
 
 ```ts
 const schema = vv.object({

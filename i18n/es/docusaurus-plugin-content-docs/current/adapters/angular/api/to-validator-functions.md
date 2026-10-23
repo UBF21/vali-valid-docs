@@ -82,7 +82,7 @@ errores de cada campo sobre su propio control vía `control.setErrors()`. Un err
   validador vía `setErrors()` — cualquier control cuyo path no esté en el set se deja intacto.
   Así es como `toFormGroup()` evita que su validador de grupo sobrescriba un campo que ya tiene
   su propio validador independiente por campo (ver
-  [architecture.md](/docs/adapters/angular/guides/architecture)). Omitilo para el
+  [Arquitectura: funciones puente, no una librería de estado de formulario](/docs/adapters/angular/guides/architecture)). Omitilo para el
   comportamiento original de distribución completa (cualquier uso directo standalone de esta
   función).
 

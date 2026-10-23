@@ -77,7 +77,7 @@ objetos anidados (un campo `.when()` tres niveles abajo en `vv.object()`s anidad
 correctamente) pero deliberadamente **no** recurre en items de `vv.array()` — un check `.when()`
 dentro de un elemento de array de tamaño dinámico no puede recibir un dot-path estático de
 Angular de antemano. Esos campos específicos recurren en cambio al validador de contenedor propio
-del array; ver [nested-forms-and-arrays.md](/docs/adapters/angular/guides/nested-forms-and-arrays).
+del array; ver [Formularios y arrays anidados](/docs/adapters/angular/guides/nested-forms-and-arrays).
 
 ```ts
 const schema = vv.object({

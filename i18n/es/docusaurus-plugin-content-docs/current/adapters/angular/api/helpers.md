@@ -23,7 +23,7 @@ refleja en `.data` si tiene éxito.
 - **Pasá el mismo `options` (especialmente `ruleSets`) que le diste a `toFormGroup()` para este
   formulario** — de otro modo esto re-valida con todos los checks sin condición, lo que puede
   resurgir un check que un wizard multi-paso deliberadamente excluyó de su validación inline. Ver
-  [rulesets-wizards.md](/docs/adapters/angular/guides/rulesets-wizards).
+  [RuleSets y wizards multi-paso](/docs/adapters/angular/guides/rulesets-wizards).
 - Lanza una excepción si `schema._hasAsync` — esta función es sync-only por diseño; llamá a
   `schema.safeParseAsync(form.getRawValue())` directamente en su lugar para un schema async.
 - Normaliza un `null` crudo a nivel raíz de un campo de vuelta a `undefined` antes de parsear,
@@ -60,7 +60,7 @@ function getFieldWarningsAsync<S extends Shape>(/* mismos params */): Promise<st
 Re-parsea `{ ...allData, [field]: value }` contra `schema` y devuelve solo los mensajes no
 bloqueantes (`'warning'`/`'info'`) de `field` — nunca sus errores bloqueantes. Es standalone
 porque el `ValidatorFn`/`.errors` de Angular no tiene concepto de "no bloqueante" (ver
-[warnings.md](/docs/adapters/angular/guides/warnings)). Devuelve `[]`, nunca `null`, cuando
+[Warnings no bloqueantes](/docs/adapters/angular/guides/warnings)). Devuelve `[]`, nunca `null`, cuando
 el campo no tiene warnings, así los llamadores pueden renderizar el resultado sin condiciones.
 
 ```ts
@@ -109,7 +109,7 @@ Valida un elemento de array contra el schema de **item** de `field` en aislamien
 feedback en vivo en un input de "agregar tag" antes de agregarlo al `FormArray` — sin volver a
 correr los propios checks del array (`.min()`/`.max()`/`.arrayUnique()`/etc.), que solo tienen
 sentido una vez que el item ya está en el array. Lanza una excepción si `field` no es un campo
-`vv.array()` en `schema`. Ver [array-fields.md](/docs/adapters/angular/guides/array-fields).
+`vv.array()` en `schema`. Ver [Campos de array: validación de item en vivo antes de agregarlo](/docs/adapters/angular/guides/array-fields).
 
 ---
 

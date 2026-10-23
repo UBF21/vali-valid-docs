@@ -228,3 +228,43 @@
 @media (prefers-reduced-motion: reduce) {
   .fadeInUp, .fadeInUp > * { animation: none; }
 }
+
+/* Light-mode overrides — Hero hardcodes a dark "terminal" palette above;
+   these lighten it so the hero stays coherent when the site is in light mode. */
+:global(html[data-theme='light']) .hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.12), transparent 45%),
+    radial-gradient(circle at top left, #eef1ff, #f8fafc 60%);
+  color: #1a1a2e;
+}
+:global(html[data-theme='light']) .heroTagline { color: #52526b; }
+:global(html[data-theme='light']) .badge {
+  background: #eceaf7;
+  color: #39395a !important;
+}
+:global(html[data-theme='light']) .badge:hover { background: #dedbf2; }
+:global(html[data-theme='light']) .ctaSecondary {
+  border: 1px solid #c7c7dd;
+  color: #1a1a2e !important;
+}
+:global(html[data-theme='light']) .installBox { background: #eceaf7; }
+:global(html[data-theme='light']) .installBox code { color: #39395a; }
+:global(html[data-theme='light']) .copyButton {
+  border: 1px solid #c7c7dd;
+  background: #eceaf7;
+  color: #39395a;
+}
+:global(html[data-theme='light']) .copyButton:hover { background: #dedbf2; }
+:global(html[data-theme='light']) .codeWindow {
+  border: 1px solid #d9d9ea;
+  background: #ffffff;
+}
+:global(html[data-theme='light']) .codeWindowHeader {
+  background: #f1f0fa;
+  border-bottom: 1px solid #d9d9ea;
+}
+:global(html[data-theme='light']) .codeWindowFilename { color: #70708c; }
+:global(html[data-theme='light']) .errorCallout {
+  background: #fdeef1;
+  color: #9c3a51;
+}

@@ -1,0 +1,123 @@
+.hero {
+  padding: 4rem 2rem;
+  background: radial-gradient(circle at top left, #1a1530, #0b0b14 60%);
+  color: #f1f1f8;
+}
+.heroInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+.versionPill {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #38bdf8;
+  border-radius: 999px;
+  color: #38bdf8;
+  font-size: 0.8rem;
+  font-family: var(--ifm-font-family-monospace);
+}
+.heroTitle { font-size: 3.5rem; margin: 1rem 0; }
+.heroTitleAccent {
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.heroTagline { font-size: 1.1rem; color: #b7b7c9; max-width: 42ch; }
+.frameworkBadges { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.badge {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: #1e1b33;
+  color: #d8d8e8 !important;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.heroCtas { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.ctaPrimary {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+  color: #0b0b14 !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ctaSecondary {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #3a3a52;
+  color: #f1f1f8 !important;
+  text-decoration: none;
+}
+.installBox {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #14121f;
+  border-radius: 0.4rem;
+  font-family: var(--ifm-font-family-monospace);
+}
+.installBox code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #e4e4f0;
+}
+.statBar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+.statValue { font-size: 2.5rem; font-weight: 700; color: #22d3ee; }
+.statLabel { color: var(--ifm-color-emphasis-700); }
+.sectionTitle { text-align: center; font-size: 2rem; margin-bottom: 2rem; }
+.quickstartSection, .exploreSection { max-width: 1100px; margin: 4rem auto; padding: 0 2rem; }
+.quickstartGrid, .exploreGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.quickstartCard, .exploreCard, .featureCard {
+  padding: 1.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: inherit;
+}
+.stepBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+  color: #0b0b14;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.featureSection { max-width: 1200px; margin: 4rem auto; padding: 0 2rem; }
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.featureNumber { color: var(--ifm-color-emphasis-500); font-family: var(--ifm-font-family-monospace); }
+.finalCta {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--ifm-color-emphasis-100);
+  border-radius: 1rem;
+  max-width: 900px;
+  margin: 4rem auto;
+}
+@media (max-width: 900px) {
+  .heroInner { grid-template-columns: 1fr; }
+  .statBar { grid-template-columns: repeat(2, 1fr); }
+}

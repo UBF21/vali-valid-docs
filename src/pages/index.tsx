@@ -1,43 +1,25 @@
 import type {ReactNode} from 'react';
-import clsx from 'clsx';
-import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
-import Heading from '@theme/Heading';
-
-import styles from './index.module.css';
-
-function HomepageHeader() {
-  const {siteConfig} = useDocusaurusContext();
-  return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/getting-started">
-            Get Started
-          </Link>
-        </div>
-      </div>
-    </header>
-  );
-}
+import Hero from '@site/src/components/HomepageSections/Hero';
+import StatBar from '@site/src/components/HomepageSections/StatBar';
+import QuickstartSteps from '@site/src/components/HomepageSections/QuickstartSteps';
+import FeatureGrid from '@site/src/components/HomepageSections/FeatureGrid';
+import ExploreCards from '@site/src/components/HomepageSections/ExploreCards';
+import FinalCta from '@site/src/components/HomepageSections/FinalCta';
 
 export default function Home(): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
-      <HomepageHeader />
+      title="Vali-Valid"
+      description="Schema validation for TypeScript — React, Vue, Svelte, Angular & 6 server frameworks"
+    >
+      <Hero />
       <main>
-        <HomepageFeatures />
+        <StatBar />
+        <QuickstartSteps />
+        <FeatureGrid />
+        <ExploreCards />
+        <FinalCta />
       </main>
     </Layout>
   );

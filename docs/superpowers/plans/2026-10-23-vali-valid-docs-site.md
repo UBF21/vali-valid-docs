@@ -929,7 +929,11 @@ git commit -m "feat: add custom homepage (hero, stats, quickstart, features, exp
 **Files:**
 - Create: `docs/core/guides/*.md` (10 files) + `i18n/es/docusaurus-plugin-content-docs/current/core/guides/*.md` (10 files)
 - Create: `docs/core/api/*.md` (8 files) + `i18n/es/docusaurus-plugin-content-docs/current/core/api/*.md` (8 files)
-- Delete: `docs/core/guides/_placeholder.md`, `docs/core/api/_placeholder.md` (from Task 1 Step 9)
+- Delete: `docs/core/guides/{quickstart,server-adapters,severity,rulesets,dates-and-timezones,problem-details}.md`,
+  `docs/core/api/placeholder.md` (Task 1 actually shipped slug-matching stub files here, NOT a
+  single `_placeholder.md` — underscore-prefixed files are invisible to Docusaurus's docs plugin,
+  and `getting-started.md`'s own mandated links needed real slugs to resolve under
+  `onBrokenLinks: 'throw'`; see Task 1's report for the full reasoning)
 
 **Interfaces:**
 - Consumes: Task 1's sidebar category structure (`core/guides`, `core/api` directories must
@@ -940,8 +944,12 @@ git commit -m "feat: add custom homepage (hero, stats, quickstart, features, exp
 - [ ] **Step 1: Delete this category's placeholders**
 
 ```bash
-rm docs/core/guides/_placeholder.md docs/core/api/_placeholder.md
+rm docs/core/guides/quickstart.md docs/core/guides/server-adapters.md docs/core/guides/severity.md docs/core/guides/rulesets.md docs/core/guides/dates-and-timezones.md docs/core/guides/problem-details.md docs/core/api/placeholder.md
 ```
+
+(These 6 guide-stub filenames collide 1:1 with 6 of this task's own real output filenames in Step
+3 below — deleting them first, then writing the real file at the same path, is equivalent to
+overwriting; either order works, but delete-then-write matches the rest of this plan's pattern.)
 
 - [ ] **Step 2: Read every source file**
 
@@ -1017,7 +1025,9 @@ git commit -m "docs: migrate core guides and API reference (en/es)"
 **Files:**
 - Create: `docs/adapters/react/guides/*.md` (5 files) + es counterparts (5 files)
 - Create: `docs/adapters/react/api/use-vali-valid.md` + es counterpart
-- Delete: `docs/adapters/react/guides/_placeholder.md`, `docs/adapters/react/api/_placeholder.md`
+- Delete: `docs/adapters/react/guides/quickstart.md`, `docs/adapters/react/api/placeholder.md`
+  (Task 1 shipped a slug-matching `quickstart.md` stub here, not `_placeholder.md` — see the note
+  on Task 3's delete step above for why)
 
 **Interfaces:**
 - Consumes: Task 1's sidebar structure. Independent of Task 3 (no cross-links expected between
@@ -1028,7 +1038,7 @@ git commit -m "docs: migrate core guides and API reference (en/es)"
 - [ ] **Step 1: Delete this category's placeholders**
 
 ```bash
-rm docs/adapters/react/guides/_placeholder.md docs/adapters/react/api/_placeholder.md
+rm docs/adapters/react/guides/quickstart.md docs/adapters/react/api/placeholder.md
 ```
 
 - [ ] **Step 2: Read every source file**
@@ -1079,7 +1089,9 @@ git commit -m "docs: migrate React adapter guides and API reference (en/es)"
 **Files:**
 - Create: `docs/adapters/vue/guides/*.md` (5 files) + es counterparts
 - Create: `docs/adapters/vue/api/use-vali-valid.md` + es counterpart
-- Delete: `docs/adapters/vue/guides/_placeholder.md`, `docs/adapters/vue/api/_placeholder.md`
+- Delete: `docs/adapters/vue/guides/quickstart.md`, `docs/adapters/vue/api/placeholder.md`
+  (Task 1 shipped a slug-matching `quickstart.md` stub here, not `_placeholder.md` — see the note
+  on Task 3's delete step above for why)
 
 **Interfaces:**
 - Consumes: Task 1's sidebar structure. Independent of Tasks 3-4.
@@ -1088,7 +1100,7 @@ git commit -m "docs: migrate React adapter guides and API reference (en/es)"
 - [ ] **Step 1: Delete this category's placeholders**
 
 ```bash
-rm docs/adapters/vue/guides/_placeholder.md docs/adapters/vue/api/_placeholder.md
+rm docs/adapters/vue/guides/quickstart.md docs/adapters/vue/api/placeholder.md
 ```
 
 - [ ] **Step 2: Read every source file**
@@ -1130,7 +1142,9 @@ git commit -m "docs: migrate Vue adapter guides and API reference (en/es)"
 **Files:**
 - Create: `docs/adapters/svelte/guides/*.md` (6 files) + es counterparts
 - Create: `docs/adapters/svelte/api/create-vali-valid.md`, `use-vali-valid-svelte.md` + es counterparts
-- Delete: `docs/adapters/svelte/guides/_placeholder.md`, `docs/adapters/svelte/api/_placeholder.md`
+- Delete: `docs/adapters/svelte/guides/quickstart.md`, `docs/adapters/svelte/api/placeholder.md`
+  (Task 1 shipped a slug-matching `quickstart.md` stub here, not `_placeholder.md` — see the note
+  on Task 3's delete step above for why)
 
 **Interfaces:**
 - Consumes: Task 1's sidebar structure. Independent of Tasks 3-5.
@@ -1139,7 +1153,7 @@ git commit -m "docs: migrate Vue adapter guides and API reference (en/es)"
 - [ ] **Step 1: Delete this category's placeholders**
 
 ```bash
-rm docs/adapters/svelte/guides/_placeholder.md docs/adapters/svelte/api/_placeholder.md
+rm docs/adapters/svelte/guides/quickstart.md docs/adapters/svelte/api/placeholder.md
 ```
 
 - [ ] **Step 2: Read every source file**
@@ -1186,7 +1200,9 @@ git commit -m "docs: migrate Svelte adapter guides and API reference (en/es)"
 **Files:**
 - Create: `docs/adapters/angular/guides/*.md` (6 files) + es counterparts
 - Create: `docs/adapters/angular/api/to-validator-functions.md`, `to-form-group.md`, `helpers.md` + es counterparts
-- Delete: `docs/adapters/angular/guides/_placeholder.md`, `docs/adapters/angular/api/_placeholder.md`
+- Delete: `docs/adapters/angular/guides/quickstart.md`, `docs/adapters/angular/api/placeholder.md`
+  (Task 1 shipped a slug-matching `quickstart.md` stub here, not `_placeholder.md` — see the note
+  on Task 3's delete step above for why)
 
 **Interfaces:**
 - Consumes: Task 1's sidebar structure. Independent of Tasks 3-6.
@@ -1195,7 +1211,7 @@ git commit -m "docs: migrate Svelte adapter guides and API reference (en/es)"
 - [ ] **Step 1: Delete this category's placeholders**
 
 ```bash
-rm docs/adapters/angular/guides/_placeholder.md docs/adapters/angular/api/_placeholder.md
+rm docs/adapters/angular/guides/quickstart.md docs/adapters/angular/api/placeholder.md
 ```
 
 - [ ] **Step 2: Read every source file**
@@ -1283,10 +1299,12 @@ Checklist (Spanish, `http://localhost:3000/es/`):
 
 - [ ] **Step 3: Remove dev-only artifacts**
 
-Confirm no `_placeholder.md` files remain anywhere under `docs/` or `i18n/`:
+Confirm no leftover placeholder/stub files remain anywhere under `docs/` or `i18n/` (Task 1 shipped
+these as `placeholder.md` and slug-matching stubs like `quickstart.md`/`severity.md` with
+`sidebar_position: 999`, not literally `_placeholder.md` — see Task 3's delete-step note):
 
 ```bash
-find docs i18n -name "_placeholder.md"
+grep -rl "sidebar_position: 999" docs i18n
 ```
 
 Expected: no output. If any remain, a content-migration task (3-7) was skipped for that category —

@@ -20,7 +20,7 @@ const STEPS = [
     n: '03',
     title: 'Validate',
     body: '`safeParse()` never throws — always a typed result.',
-    code: `const result = schema.safeParse(data);\nif (!result.success) { /* ... */ }`,
+    code: `const result = schema.safeParse(data);\nif (!result.success) {\n  /* ... */\n}`,
   },
 ];
 

@@ -5,6 +5,7 @@ import StatBar from '@site/src/components/HomepageSections/StatBar';
 import QuickstartSteps from '@site/src/components/HomepageSections/QuickstartSteps';
 import FeatureGrid from '@site/src/components/HomepageSections/FeatureGrid';
 import ExploreCards from '@site/src/components/HomepageSections/ExploreCards';
+import CreatedBy from '@site/src/components/HomepageSections/CreatedBy';
 import FinalCta from '@site/src/components/HomepageSections/FinalCta';
 
 export default function Home(): ReactNode {
@@ -19,6 +20,7 @@ export default function Home(): ReactNode {
         <QuickstartSteps />
         <FeatureGrid />
         <ExploreCards />
+        <CreatedBy />
         <FinalCta />
       </main>
     </Layout>

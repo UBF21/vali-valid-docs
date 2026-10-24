@@ -1,0 +1,42 @@
+import type {ReactNode} from 'react';
+import Link from '@docusaurus/Link';
+import {siGithub} from 'simple-icons';
+import styles from './styles.module.css';
+
+// lucide-react dropped brand/logo icons (github included) — simple-icons is
+// already a project dependency for the framework logos on this page, so the
+// GitHub mark reuses that instead of a hand-rolled SVG.
+function GithubIcon(): ReactNode {
+  return (
+    <svg viewBox="0 0 24 24" width={20} height={20} fill="currentColor" aria-hidden="true">
+      <path d={siGithub.path} />
+    </svg>
+  );
+}
+
+export default function CreatedBy(): ReactNode {
+  return (
+    <section className={styles.createdBy}>
+      <img
+        className={styles.createdByAvatar}
+        src="https://github.com/UBF21.png"
+        alt="UBF21"
+        width={60}
+        height={60}
+        loading="lazy"
+      />
+      <p className={styles.createdByText}>
+        Built and maintained by{' '}
+        <Link to="https://github.com/UBF21">Felipe Rafael Montenegro Morriberon</Link>
+      </p>
+      <Link
+        className={styles.createdByLink}
+        to="https://github.com/UBF21/Vali-Valid"
+        aria-label="Vali-Valid on GitHub"
+      >
+        <GithubIcon />
+        UBF21/Vali-Valid
+      </Link>
+    </section>
+  );
+}

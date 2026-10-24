@@ -169,6 +169,7 @@
   gap: 1.5rem;
 }
 .quickstartCard, .exploreCard, .featureCard {
+  position: relative;
   padding: 1.5rem;
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: 0.75rem;
@@ -177,6 +178,29 @@
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   opacity: 0;
   transform: translateY(20px);
+  overflow: hidden;
+}
+/* Top accent bar — every card gets a visible brand-colored edge, in both themes. */
+.quickstartCard::before, .exploreCard::before, .featureCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+}
+
+/* The CodeBlock inside a quickstart card manages its own horizontal scroll
+   container (Infima's `pre { overflow: auto; }`). A long single-line sample
+   (e.g. step 3's safeParse() result) overflows the card at narrow widths and
+   shows a scrollbar. Force the code to wrap instead — overflow-x: hidden
+   guarantees no scrollbar ever appears, white-space/overflow-wrap make it
+   wrap at real token boundaries so nothing gets clipped. */
+.quickstartCard :global(pre) {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
 }
 .quickstartCard:global(.revealed), .exploreCard:global(.revealed), .featureCard:global(.revealed) {
   animation: fadeInUp 0.5s ease both;
@@ -198,6 +222,17 @@
 .featureGrid > *:nth-child(8):global(.revealed) { animation-delay: 0.4s; }
 .featureGrid > *:nth-child(9):global(.revealed) { animation-delay: 0.45s; }
 .featureGrid > *:nth-child(10):global(.revealed) { animation-delay: 0.5s; }
+.exploreIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: 0.75rem;
+  border-radius: 0.5rem;
+  background: rgba(148, 163, 184, 0.18);
+  color: var(--ifm-color-emphasis-700);
+}
 .stepBadge, .featureBadge {
   display: inline-flex;
   align-items: center;
@@ -219,11 +254,45 @@
 .finalCta {
   text-align: center;
   padding: 4rem 2rem;
-  background: var(--ifm-color-emphasis-100);
+  background:
+    linear-gradient(135deg, rgba(34, 211, 238, 0.1), rgba(129, 140, 248, 0.1)),
+    var(--ifm-color-emphasis-100);
   border-radius: 1rem;
   max-width: 900px;
   margin: 4rem auto;
 }
+:global(html[data-theme='dark']) .finalCta {
+  background:
+    linear-gradient(135deg, rgba(34, 211, 238, 0.16), rgba(129, 140, 248, 0.16)),
+    var(--ifm-color-emphasis-100);
+}
+
+.createdBy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+.createdByAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid var(--ifm-color-emphasis-300);
+}
+.createdByText { color: var(--ifm-color-emphasis-700); margin: 0; }
+.createdByLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700) !important;
+  text-decoration: none;
+}
+.createdByLink:hover { color: var(--ifm-color-primary) !important; }
 @media (max-width: 900px) {
   .heroInner { grid-template-columns: 1fr; }
   .statBar { grid-template-columns: repeat(2, 1fr); }
@@ -320,18 +389,31 @@
   color: #9c3a51;
 }
 
-/* Light-mode card depth — these rendered as flat white boxes with a thin gray
-   border and no shadow at all. Off-white background + color-tinted shadow
-   gives them the same sense of depth the dark theme already has. */
+/* Light-mode card depth — round 1 (off-white bg + light shadow) read as too
+   flat/plain against a white page. Round 2: visible elevation at rest (not
+   just on hover), an intentional cyan-tinted border instead of the Infima
+   hairline gray, plus the top accent bar from the shared rule above. */
 :global(html[data-theme='light']) .quickstartCard,
 :global(html[data-theme='light']) .exploreCard,
 :global(html[data-theme='light']) .featureCard {
   background: #fafbfe;
-  box-shadow: 0 4px 16px rgba(34, 211, 238, 0.08), 0 1px 3px rgba(15, 23, 42, 0.06);
+  border-color: rgba(34, 211, 238, 0.18);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04),
+    0 4px 16px rgba(34, 211, 238, 0.08);
 }
 :global(html[data-theme='light']) .quickstartCard:hover,
 :global(html[data-theme='light']) .exploreCard:hover,
 :global(html[data-theme='light']) .featureCard:hover {
-  border-color: rgba(34, 211, 238, 0.35);
+  border-color: rgba(34, 211, 238, 0.4);
   box-shadow: 0 10px 28px rgba(34, 211, 238, 0.14), 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+/* Dark-mode card depth — round 2: same "visible at rest" treatment as light
+   mode, tuned for a dark background (cyan-tinted glow instead of a gray
+   shadow, lighter-than-background border instead of the default hairline). */
+:global(html[data-theme='dark']) .quickstartCard,
+:global(html[data-theme='dark']) .exploreCard,
+:global(html[data-theme='dark']) .featureCard {
+  border-color: rgba(129, 140, 248, 0.25);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 0 20px rgba(34, 211, 238, 0.06);
 }

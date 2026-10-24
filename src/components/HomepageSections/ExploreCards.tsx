@@ -48,6 +48,9 @@ const CARDS = [
     title: 'Angular',
     body: 'Reactive Forms bridge',
     to: '/docs/adapters/angular/guides/quickstart',
+    // Angular's current brand mark is near-black (#0F0F11) — invisible on a dark chip
+    // background, so this one icon gets a fixed light backdrop regardless of site theme.
+    iconClassName: styles.exploreIconLight,
     icon: <BrandIcon icon={siAngular} />,
   },
 ];
@@ -60,7 +63,7 @@ export default function ExploreCards(): ReactNode {
       <div className={styles.exploreGrid} ref={gridRef}>
         {CARDS.map((c) => (
           <Link key={c.title} to={c.to} className={styles.exploreCard}>
-            <span className={styles.exploreIcon}>{c.icon}</span>
+            <span className={[styles.exploreIcon, c.iconClassName].filter(Boolean).join(' ')}>{c.icon}</span>
             <h3>{c.title}</h3>
             <p>{c.body}</p>
           </Link>

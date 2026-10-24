@@ -233,6 +233,10 @@
   background: rgba(148, 163, 184, 0.18);
   color: var(--ifm-color-emphasis-700);
 }
+/* Angular's current brand mark is near-black — needs a fixed light backdrop in both themes. */
+.exploreIconLight {
+  background: #f1f1f4;
+}
 .stepBadge, .featureBadge {
   display: inline-flex;
   align-items: center;
@@ -267,22 +271,42 @@
     var(--ifm-color-emphasis-100);
 }
 
-.createdBy {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  text-align: center;
+.createdBySection {
   max-width: 900px;
-  margin: 3rem auto;
+  margin: 4rem auto;
   padding: 0 2rem;
 }
+.createdBy {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+.createdBy::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+}
 .createdByAvatar {
+  flex-shrink: 0;
   width: 60px;
   height: 60px;
   border-radius: 50%;
   border: 2px solid var(--ifm-color-emphasis-300);
 }
+.createdByBody { display: flex; flex-direction: column; gap: 0.35rem; }
 .createdByText { color: var(--ifm-color-emphasis-700); margin: 0; }
 .createdByLink {
   display: inline-flex;
@@ -291,8 +315,21 @@
   font-size: 0.9rem;
   color: var(--ifm-color-emphasis-700) !important;
   text-decoration: none;
+  width: fit-content;
 }
 .createdByLink:hover { color: var(--ifm-color-primary) !important; }
+:global(html[data-theme='light']) .createdBy {
+  border-color: rgba(34, 211, 238, 0.18);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08), 0 4px 16px rgba(34, 211, 238, 0.08);
+}
+:global(html[data-theme='dark']) .createdBy {
+  border-color: rgba(129, 140, 248, 0.25);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 0 20px rgba(34, 211, 238, 0.06);
+}
+@media (max-width: 480px) {
+  .createdBy { flex-direction: column; text-align: center; }
+  .createdByLink { margin: 0 auto; }
+}
 @media (max-width: 900px) {
   .heroInner { grid-template-columns: 1fr; }
   .statBar { grid-template-columns: repeat(2, 1fr); }
@@ -335,10 +372,22 @@
   background: radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.22), transparent 45%);
   animation: heroGlowPulse 10s ease-in-out infinite;
 }
-.hero { position: relative; }
+.hero { position: relative; overflow: hidden; }
 .hero > * { position: relative; z-index: 1; }
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #22d3ee, #818cf8);
+}
 @media (prefers-reduced-motion: reduce) {
-  :global(html[data-theme='dark']) .hero::before { animation: none; }
+  :global(html[data-theme='dark']) .hero::before,
+  :global(html[data-theme='light']) .hero::before {
+    animation: none;
+  }
 }
 
 /* Dark-mode card hover — adds a soft cyan glow on top of the existing lift,
@@ -353,9 +402,18 @@
    these lighten it so the hero stays coherent when the site is in light mode. */
 :global(html[data-theme='light']) .hero {
   background:
-    radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.12), transparent 45%),
-    radial-gradient(circle at top left, #eef1ff, #f8fafc 60%);
+    radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.28), transparent 50%),
+    radial-gradient(circle at 10% 90%, rgba(34, 211, 238, 0.22), transparent 55%),
+    linear-gradient(135deg, #eef1ff, #ffffff 55%);
   color: #1a1a2e;
+}
+:global(html[data-theme='light']) .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.22), transparent 45%);
+  animation: heroGlowPulse 10s ease-in-out infinite;
 }
 :global(html[data-theme='light']) .heroTagline { color: #52526b; }
 :global(html[data-theme='light']) .badge {

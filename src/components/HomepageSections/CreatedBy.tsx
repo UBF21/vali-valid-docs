@@ -16,27 +16,31 @@ function GithubIcon(): ReactNode {
 
 export default function CreatedBy(): ReactNode {
   return (
-    <section className={styles.createdBy}>
-      <img
-        className={styles.createdByAvatar}
-        src="https://github.com/UBF21.png"
-        alt="UBF21"
-        width={60}
-        height={60}
-        loading="lazy"
-      />
-      <p className={styles.createdByText}>
-        Built and maintained by{' '}
-        <Link to="https://github.com/UBF21">Felipe Rafael Montenegro Morriberon</Link>
-      </p>
-      <Link
-        className={styles.createdByLink}
-        to="https://github.com/UBF21/Vali-Valid"
-        aria-label="Vali-Valid on GitHub"
-      >
-        <GithubIcon />
-        UBF21/Vali-Valid
-      </Link>
+    <section className={styles.createdBySection}>
+      <div className={styles.createdBy}>
+        <img
+          className={styles.createdByAvatar}
+          src="https://github.com/UBF21.png"
+          alt="UBF21"
+          width={60}
+          height={60}
+          loading="lazy"
+        />
+        <div className={styles.createdByBody}>
+          <p className={styles.createdByText}>
+            Built and maintained by{' '}
+            <Link to="https://github.com/UBF21">Felipe Rafael Montenegro Morriberon</Link>
+          </p>
+          <Link
+            className={styles.createdByLink}
+            to="https://github.com/UBF21/Vali-Valid"
+            aria-label="Vali-Valid on GitHub"
+          >
+            <GithubIcon />
+            UBF21/Vali-Valid
+          </Link>
+        </div>
+      </div>
     </section>
   );
 }

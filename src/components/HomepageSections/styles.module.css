@@ -233,8 +233,11 @@
   background: rgba(148, 163, 184, 0.18);
   color: var(--ifm-color-emphasis-700);
 }
-/* Angular's current brand mark is near-black — needs a fixed light backdrop in both themes. */
-.exploreIconLight {
+/* Angular/Express/Fastify/Koa's brand marks are near-black — need a fixed
+   light backdrop in both themes. Doubled class on the selector so this wins
+   over .exploreIcon/.serverIcon's own background regardless of CSS source
+   order (equal specificity would otherwise let source order decide). */
+.exploreIconLight.exploreIconLight {
   background: #f1f1f4;
 }
 .stepBadge, .featureBadge {
@@ -254,6 +257,62 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1rem;
+}
+.serverSection { max-width: 1100px; margin: 4rem auto; padding: 0 2rem; }
+.serverGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+.serverCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.25rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: var(--ifm-font-color-base) !important;
+  font-weight: 600;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+.serverCard:global(.revealed) { animation: fadeInUp 0.5s ease both; }
+.serverGrid > *:nth-child(1):global(.revealed) { animation-delay: 0.05s; }
+.serverGrid > *:nth-child(2):global(.revealed) { animation-delay: 0.1s; }
+.serverGrid > *:nth-child(3):global(.revealed) { animation-delay: 0.15s; }
+.serverGrid > *:nth-child(4):global(.revealed) { animation-delay: 0.2s; }
+.serverGrid > *:nth-child(5):global(.revealed) { animation-delay: 0.25s; }
+.serverGrid > *:nth-child(6):global(.revealed) { animation-delay: 0.3s; }
+.serverCard:hover {
+  transform: translateY(-4px);
+  border-color: var(--ifm-color-emphasis-500);
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.25);
+}
+.serverIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background: rgba(148, 163, 184, 0.18);
+}
+@media (prefers-reduced-motion: reduce) {
+  .serverCard { opacity: 1; transform: none; }
+  .serverCard:global(.revealed) { animation: none; }
+}
+:global(html[data-theme='light']) .serverCard {
+  background: #fafbfe;
+  border-color: rgba(34, 211, 238, 0.18);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08), 0 4px 16px rgba(34, 211, 238, 0.08);
+}
+:global(html[data-theme='dark']) .serverCard {
+  border-color: rgba(129, 140, 248, 0.25);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 0 20px rgba(34, 211, 238, 0.06);
 }
 .finalCta {
   text-align: center;

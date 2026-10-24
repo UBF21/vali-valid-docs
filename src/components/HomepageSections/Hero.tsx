@@ -2,6 +2,7 @@ import type {ReactNode} from 'react';
 import {useState} from 'react';
 import Link from '@docusaurus/Link';
 import CodeBlock from '@theme/CodeBlock';
+import ParticleField from './ParticleField';
 import styles from './styles.module.css';
 
 const QUICKSTART_CODE = `import { vv } from 'vali-valid';
@@ -96,6 +97,7 @@ function HeroCodePanel(): ReactNode {
 export default function Hero(): ReactNode {
   return (
     <header className={styles.hero}>
+      <ParticleField />
       <div className={styles.heroInner}>
         <HeroCopy />
         <HeroCodePanel />

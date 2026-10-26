@@ -1,6 +1,7 @@
 ---
 title: "Quickstart"
 sidebar_position: 1
+description: "Install vali-valid and write your first schema — parse() vs safeParse(), async validation, and type inference with vv.infer<>."
 ---
 
 # Quickstart

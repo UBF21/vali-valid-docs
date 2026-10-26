@@ -1,6 +1,7 @@
 ---
 title: "API reference — Collections"
 sidebar_position: 2
+description: "Exact signatures for object(), array(), tuple(), record(), set(), and map() — pick/omit/extend/merge/partial and array-length checks."
 ---
 
 # API reference — Collections

@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — Primitivas"
 sidebar_position: 1
+description: "Todos los métodos de string, number, boolean, date, bigint, literal, enum, nativeEnum y las primitivas raras symbol/void/never/instanceOf."
 ---
 
 # Referencia de API — Primitivas

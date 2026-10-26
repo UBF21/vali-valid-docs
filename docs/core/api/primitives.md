@@ -1,6 +1,7 @@
 ---
 title: "API reference — Primitives"
 sidebar_position: 1
+description: "Every method on string, number, boolean, date, bigint, literal, enum, nativeEnum, and the rare symbol/void/never/instanceOf primitives."
 ---
 
 # API reference — Primitives

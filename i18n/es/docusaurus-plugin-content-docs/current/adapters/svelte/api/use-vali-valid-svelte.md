@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — `useValiValid`"
 sidebar_position: 2
+description: "El punto de entrada de runas de Svelte 5 — mismas opciones y forma de retorno que createValiValid, pero nunca desestructurar el resultado."
 ---
 
 # Referencia de API — `useValiValid`

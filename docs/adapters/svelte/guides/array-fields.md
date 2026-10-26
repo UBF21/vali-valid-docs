@@ -1,6 +1,7 @@
 ---
 title: "Array fields"
 sidebar_position: 6
+description: "Validate a tag-input candidate value with validateArrayItem()/validateArrayItemAsync() in isolation, without triggering the array's own min/max checks."
 ---
 
 # Array fields

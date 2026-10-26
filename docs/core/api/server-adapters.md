@@ -1,6 +1,7 @@
 ---
 title: "API reference — Server adapters"
 sidebar_position: 7
+description: "Exact types and function signatures for the Express, Fastify, Koa, Hapi, raw Node http, and NestJS validation adapters."
 ---
 
 # API reference — Server adapters

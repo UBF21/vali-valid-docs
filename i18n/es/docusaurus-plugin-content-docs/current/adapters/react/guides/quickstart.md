@@ -1,6 +1,7 @@
 ---
 title: "Inicio rápido"
 sidebar_position: 1
+description: "Instalá vali-valid-react, definí un schema, y conectá form/errors/handleChange/handleSubmit de useValiValid en un formulario de login."
 ---
 
 # Inicio rápido

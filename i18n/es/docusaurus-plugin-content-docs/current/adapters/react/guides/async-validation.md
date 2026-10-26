@@ -1,6 +1,7 @@
 ---
 title: "Validación asíncrona"
 sidebar_position: 2
+description: "Cómo escribir reglas refine() async, debounce con debounceMs, y la guarda de epoch por campo de useValiValid que descarta resultados viejos fuera de orden."
 ---
 
 # Validación asíncrona

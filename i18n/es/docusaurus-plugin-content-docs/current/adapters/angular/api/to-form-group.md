@@ -1,6 +1,7 @@
 ---
 title: "`toFormGroup`"
 sidebar_position: 2
+description: "La firma y las opciones completas del punto de entrada principal — qué controles construye, cómo siembra los valores iniciales y cuándo se adjunta el validador de grupo."
 ---
 
 # `toFormGroup`

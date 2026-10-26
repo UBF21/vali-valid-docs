@@ -1,6 +1,7 @@
 ---
 title: "`toValidator` / `toAsyncValidator` / `toGroupValidator` / `toAsyncGroupValidator`"
 sidebar_position: 1
+description: "Las funciones puente de bajo nivel sobre las que se construye toFormGroup(), para conectar un schema de vali-valid a mano a un validador de FormControl o FormGroup."
 ---
 
 # `toValidator` / `toAsyncValidator` / `toGroupValidator` / `toAsyncGroupValidator`

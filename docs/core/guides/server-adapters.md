@@ -1,6 +1,7 @@
 ---
 title: "Server adapters"
 sidebar_position: 9
+description: "The shared validation contract across all 6 server adapters — Express, Fastify, Koa, Hapi, raw Node http, and NestJS — plus query-string coercion."
 ---
 
 # Server adapters

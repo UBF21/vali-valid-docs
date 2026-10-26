@@ -1,6 +1,7 @@
 ---
 title: "Severity — warnings vs. errors"
 sidebar_position: 5
+description: "Tag a check as a non-blocking warning or info instead of a hard error, and read warnings off both successful and failed parse results."
 ---
 
 # Severity — warnings vs. errors

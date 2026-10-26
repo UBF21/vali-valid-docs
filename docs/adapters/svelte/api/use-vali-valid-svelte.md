@@ -1,6 +1,7 @@
 ---
 title: "API reference — `useValiValid`"
 sidebar_position: 2
+description: "The Svelte 5 runes entry point's options and get-accessor return value — same shape as createValiValid, but never destructure the result."
 ---
 
 # API reference — `useValiValid`

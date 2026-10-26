@@ -1,6 +1,7 @@
 ---
 title: "Viniendo de Zod"
 sidebar_position: 3
+description: "Un mapeo método a método de la API de Zod a vali-valid, más Severity, RuleSets y FormController, sin equivalente en Zod."
 ---
 
 # Viniendo de Zod

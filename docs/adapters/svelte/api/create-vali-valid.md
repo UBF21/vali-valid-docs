@@ -1,6 +1,7 @@
 ---
 title: "API reference — `createValiValid`"
 sidebar_position: 1
+description: "Every createValiValid option and Svelte-store return value — form, errors, warnings, handleSubmit, validateArrayItem, and destroy — with exact types."
 ---
 
 # API reference — `createValiValid`

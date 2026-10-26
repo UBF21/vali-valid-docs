@@ -1,6 +1,7 @@
 ---
 title: "RuleSets — validación selectiva por paso"
 sidebar_position: 4
+description: "Etiquetá checks de refine()/superRefine() con un ruleSet y activá solo un subconjunto por llamada — pensado para wizards y updates parciales."
 ---
 
 # RuleSets — validación selectiva por paso

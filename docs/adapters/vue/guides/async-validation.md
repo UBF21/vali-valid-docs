@@ -1,6 +1,7 @@
 ---
 title: "Async validation"
 sidebar_position: 2
+description: "Async refine() checks, debounceMs, and the two epoch counters (global and per-field) useValiValid uses to stop stale async results overwriting newer ones."
 ---
 
 # Async validation

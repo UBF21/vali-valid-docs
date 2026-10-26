@@ -1,6 +1,7 @@
 ---
 title: "Campos de array: validación de item en vivo antes de agregarlo"
 sidebar_position: 6
+description: "Validá el valor candidato de un input add-tag con validateArrayItem()/validateArrayItemAsync() antes de empujarlo a un FormArray."
 ---
 
 # Campos de array: validación de item en vivo antes de agregarlo

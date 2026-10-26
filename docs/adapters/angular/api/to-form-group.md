@@ -1,6 +1,7 @@
 ---
 title: "`toFormGroup`"
 sidebar_position: 2
+description: "The main entry point's full signature and options — what controls it builds, how initial values are seeded, and when the group validator attaches."
 ---
 
 # `toFormGroup`

@@ -1,6 +1,7 @@
 ---
 title: "Campos array — validación en vivo de un solo item"
 sidebar_position: 5
+description: "Validá un borrador de tag/invitado con validateArrayItem()/validateArrayItemAsync() antes de pushearlo, sin correr los checks min/max del array completo."
 ---
 
 # Campos array — validación en vivo de un solo item

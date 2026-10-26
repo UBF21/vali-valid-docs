@@ -1,6 +1,7 @@
 ---
 title: "Quickstart"
 sidebar_position: 1
+description: "Install vali-valid-vue and wire the useValiValid composable's form/errors/handleChange/handleSubmit into a Composition API login form."
 ---
 
 # Quickstart

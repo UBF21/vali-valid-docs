@@ -1,6 +1,7 @@
 ---
 title: "Campos de array"
 sidebar_position: 6
+description: "Validá un valor candidato de tag-input con validateArrayItem()/validateArrayItemAsync() en forma aislada, sin disparar los checks min/max del array."
 ---
 
 # Campos de array

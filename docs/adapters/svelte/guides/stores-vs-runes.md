@@ -1,6 +1,7 @@
 ---
 title: "Stores vs. runes"
 sidebar_position: 2
+description: "createValiValid's Svelte stores vs. useValiValid's Svelte 5 runes object — same engine, different reactivity model, and why you must never destructure runes."
 ---
 
 # Stores vs. runes

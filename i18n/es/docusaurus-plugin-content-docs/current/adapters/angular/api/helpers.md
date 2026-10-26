@@ -1,6 +1,7 @@
 ---
 title: "Helpers"
 sidebar_position: 3
+description: "Firmas de getTypedValue, getFieldWarnings(Async), getFieldMeta, validateArrayItem(Async), withDebounce, refreshLocale y bindFileInput."
 ---
 
 # Helpers

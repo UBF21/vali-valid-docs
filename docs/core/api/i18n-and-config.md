@@ -1,6 +1,7 @@
 ---
 title: "API reference — i18n & configuration"
 sidebar_position: 8
+description: "Signatures for setLocale, addLocale/extendLocale, the DisplayNameResolver, timezone defaults, and the custom validator registry."
 ---
 
 # API reference — i18n & configuration

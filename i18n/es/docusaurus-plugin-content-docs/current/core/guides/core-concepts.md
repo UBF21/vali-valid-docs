@@ -1,6 +1,7 @@
 ---
 title: "Conceptos centrales"
 sidebar_position: 2
+description: "Por qué encadenar métodos muta el schema en lugar de clonarlo, más Issue, ValiValidError y la opción criteriaMode."
 ---
 
 # Conceptos centrales

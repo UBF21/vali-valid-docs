@@ -1,6 +1,7 @@
 ---
 title: "Nested forms and arrays"
 sidebar_position: 5
+description: "How toFormGroup() recurses nested object/array schemas into nested FormGroups/FormArrays, container-level checks, and the when()-in-array-item limitation."
 ---
 
 # Nested forms and arrays

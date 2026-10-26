@@ -1,6 +1,7 @@
 ---
 title: "Problem Details (RFC 7807)"
 sidebar_position: 7
+description: "Activar en cualquier adaptador de servidor respuestas de error RFC 7807 ProblemDetails en vez del body plano de errors."
 ---
 
 # Problem Details (RFC 7807)

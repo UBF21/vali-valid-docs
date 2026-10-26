@@ -1,6 +1,7 @@
 ---
 title: "RuleSets para wizards de varios pasos"
 sidebar_position: 3
+description: "Etiquetá checks con ruleSet y remonta useValiValid por paso del wizard para que solo corran los checks de ese paso, y validá todo en el submit final."
 ---
 
 # RuleSets para wizards de varios pasos

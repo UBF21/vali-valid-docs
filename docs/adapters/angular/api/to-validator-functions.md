@@ -1,6 +1,7 @@
 ---
 title: "`toValidator` / `toAsyncValidator` / `toGroupValidator` / `toAsyncGroupValidator`"
 sidebar_position: 1
+description: "The low-level bridge functions toFormGroup() builds on, for hand-wiring a vali-valid schema to a FormControl or FormGroup validator yourself."
 ---
 
 # `toValidator` / `toAsyncValidator` / `toGroupValidator` / `toAsyncGroupValidator`

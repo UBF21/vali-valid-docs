@@ -1,6 +1,7 @@
 ---
 title: "Arquitectura: funciones puente, no una librería de estado de formulario"
 sidebar_position: 2
+description: "Por qué este adaptador no tiene FormController, y cómo toFormGroup() separa los campos entre validadores propios y un validador de grupo compartido."
 ---
 
 # Arquitectura: funciones puente, no una librería de estado de formulario

@@ -1,6 +1,7 @@
 ---
 title: "Array fields — live validation of a single item"
 sidebar_position: 5
+description: "Validate a tag/invitee draft against validateArrayItem()/validateArrayItemAsync() before pushing it in, without running the array's own min/max checks."
 ---
 
 # Array fields — live validation of a single item

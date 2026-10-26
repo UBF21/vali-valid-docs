@@ -1,6 +1,7 @@
 ---
 title: "RuleSets — selective validation per step"
 sidebar_position: 4
+description: "Tag refine()/superRefine() checks with a ruleSet and activate only a subset per parse call — built for multi-step wizards and partial updates."
 ---
 
 # RuleSets — selective validation per step

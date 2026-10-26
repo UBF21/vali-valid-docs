@@ -1,6 +1,7 @@
 ---
 title: "Warnings — severidad no bloqueante"
 sidebar_position: 4
+description: "Etiquetá un check con severity: 'warning' para que caiga en el estado warnings separado de useValiValid en vez de bloquear errors o handleSubmit()."
 ---
 
 # Warnings — severidad no bloqueante

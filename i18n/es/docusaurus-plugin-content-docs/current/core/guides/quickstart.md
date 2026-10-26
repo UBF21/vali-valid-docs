@@ -1,6 +1,7 @@
 ---
 title: "Inicio rápido"
 sidebar_position: 1
+description: "Instalá vali-valid y escribí tu primer schema — parse() vs safeParse(), validación async e inferencia de tipos con vv.infer<>."
 ---
 
 # Inicio rápido

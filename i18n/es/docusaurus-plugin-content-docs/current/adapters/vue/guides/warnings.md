@@ -1,6 +1,7 @@
 ---
 title: "Warnings (problemas no bloqueantes)"
 sidebar_position: 4
+description: "Los checks etiquetados severity: 'warning'/'info' reportan en el objeto reactivo warnings separado de useValiValid en vez de bloquear errors o el submit."
 ---
 
 # Warnings (problemas no bloqueantes)

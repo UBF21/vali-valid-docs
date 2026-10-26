@@ -1,6 +1,7 @@
 ---
 title: "Formularios y adaptadores de frontend"
 sidebar_position: 10
+description: "Cómo FormController, agnóstico de framework, potencia los adaptadores de React, Vue, Svelte y Angular, más createStaleGuard para carreras async."
 ---
 
 # Formularios y adaptadores de frontend

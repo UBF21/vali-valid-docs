@@ -1,6 +1,7 @@
 ---
 title: "Warnings (non-blocking issues)"
 sidebar_position: 4
+description: "Checks tagged severity: 'warning'/'info' report into useValiValid's separate reactive warnings object instead of blocking errors or submission."
 ---
 
 # Warnings (non-blocking issues)

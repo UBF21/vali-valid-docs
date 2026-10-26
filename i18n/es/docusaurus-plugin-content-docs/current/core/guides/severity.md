@@ -1,6 +1,7 @@
 ---
 title: "Severity — warnings vs. errores"
 sidebar_position: 5
+description: "Etiquetá un check como warning o info no bloqueante, y leé los warnings tanto en parses exitosos como fallidos."
 ---
 
 # Severity — warnings vs. errores

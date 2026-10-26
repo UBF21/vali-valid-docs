@@ -1,6 +1,7 @@
 ---
 title: "Core concepts"
 sidebar_position: 2
+description: "Why chaining mutates a schema instead of cloning it, plus Issue, ValiValidError, and the criteriaMode option."
 ---
 
 # Core concepts

@@ -1,6 +1,7 @@
 ---
 title: "Array fields — validating one item at a time"
 sidebar_position: 5
+description: "Use validateArrayItem()/validateArrayItemAsync() to check a tag-input draft value against just the item schema, without firing whole-array rules."
 ---
 
 # Array fields — validating one item at a time

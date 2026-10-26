@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — File & Image"
 sidebar_position: 5
+description: "La forma FileLike, los checks sync de tamaño/MIME de vv.file(), y los checks async de dimensiones/aspect-ratio de vv.image() leídos de los bytes del header."
 ---
 
 # Referencia de API — File & Image

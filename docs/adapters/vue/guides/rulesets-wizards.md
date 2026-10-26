@@ -1,6 +1,7 @@
 ---
 title: "RuleSets for multi-step wizards"
 sidebar_position: 3
+description: "Tag checks with ruleSet for a wizard, why ruleSets is read only once at construction, and the two patterns for handling step changes correctly."
 ---
 
 # RuleSets for multi-step wizards

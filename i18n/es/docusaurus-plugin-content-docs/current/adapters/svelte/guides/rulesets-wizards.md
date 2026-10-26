@@ -1,6 +1,7 @@
 ---
 title: "RuleSets para wizards multi-paso"
 sidebar_position: 4
+description: "Etiquetá checks con ruleSet para cubrir cada paso del wizard con un solo schema, y por qué cambiar de paso requiere una nueva instancia, no mutar ruleSets."
 ---
 
 # RuleSets para wizards multi-paso

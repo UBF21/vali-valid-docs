@@ -1,6 +1,7 @@
 ---
 title: "Architecture: bridge functions, not a form-state library"
 sidebar_position: 2
+description: "Why this adapter has no FormController, and how toFormGroup() splits fields into independent per-control validators vs. a shared group validator."
 ---
 
 # Architecture: bridge functions, not a form-state library

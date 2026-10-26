@@ -1,6 +1,7 @@
 ---
 title: "RuleSets para wizards multi-paso"
 sidebar_position: 3
+description: "Etiquetá checks con ruleSet para un wizard, por qué ruleSets se lee una sola vez en la construcción, y los dos patrones para manejar cambios de paso."
 ---
 
 # RuleSets para wizards multi-paso

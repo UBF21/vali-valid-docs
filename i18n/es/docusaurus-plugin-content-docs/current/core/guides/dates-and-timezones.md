@@ -1,6 +1,7 @@
 ---
 title: "Fechas y zonas horarias"
 sidebar_position: 6
+description: "Todos los validadores de fecha, checks calendario-aware como minAge() e isWeekday(), y el orden de resolución de options.timezone IANA."
 ---
 
 # Fechas y zonas horarias

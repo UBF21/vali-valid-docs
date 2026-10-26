@@ -1,6 +1,7 @@
 ---
 title: "API reference — Modifiers"
 sidebar_position: 4
+description: "Every base Schema method — optional/nullable/default/catch/refine/superRefine/check/transform/pipe/brand/describe — with exact signatures."
 ---
 
 # API reference — Modifiers

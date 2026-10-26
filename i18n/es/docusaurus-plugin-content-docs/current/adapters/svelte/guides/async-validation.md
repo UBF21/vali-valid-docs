@@ -1,6 +1,7 @@
 ---
 title: "Validación async"
 sidebar_position: 3
+description: "Checks refine() async, la opción debounceMs, y la guarda de epoch (de campo y global) que evita que una respuesta async fuera de orden gane."
 ---
 
 # Validación async

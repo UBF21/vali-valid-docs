@@ -1,6 +1,7 @@
 ---
 title: "Forms and frontend adapters"
 sidebar_position: 10
+description: "How the framework-agnostic FormController powers the React, Vue, Svelte, and Angular adapters, plus createStaleGuard for async races."
 ---
 
 # Forms and frontend adapters

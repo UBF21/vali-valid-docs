@@ -1,6 +1,7 @@
 ---
 title: "Warnings"
 sidebar_position: 5
+description: "Los checks etiquetados severity: 'warning'/'info' aparecen en un estado warnings separado que nunca bloquea isValid, más la diferencia de forma con errors."
 ---
 
 # Warnings

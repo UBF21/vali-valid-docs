@@ -1,6 +1,7 @@
 ---
 title: "Quickstart"
 sidebar_position: 1
+description: "Install vali-valid-angular and build a typed Reactive Forms FormGroup with toFormGroup(), then read a validated result with getTypedValue()."
 ---
 
 # Quickstart

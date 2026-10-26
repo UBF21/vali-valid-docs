@@ -1,6 +1,7 @@
 ---
 title: "Examples"
 sidebar_position: 1
+description: "Interactive runnable examples are coming soon — for now, every guide page already includes working, copy-pasteable code samples."
 ---
 
 # Examples

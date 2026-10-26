@@ -1,6 +1,7 @@
 ---
 title: "RuleSets for multi-step wizards"
 sidebar_position: 3
+description: "Tag checks with ruleSet and remount useValiValid per wizard step so only that step's checks run, then validate everything on final submit."
 ---
 
 # RuleSets for multi-step wizards

@@ -1,6 +1,7 @@
 ---
 title: "Primeros pasos"
 sidebar_position: 1
+description: "Elegí el paquete de vali-valid correcto para tu stack — solo el core, o combinado con el adaptador de React, Vue, Svelte o Angular."
 ---
 
 # Primeros pasos

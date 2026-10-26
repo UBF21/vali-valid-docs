@@ -1,6 +1,7 @@
 ---
 title: "RuleSets for multi-step wizards"
 sidebar_position: 4
+description: "Tag checks with ruleSet to cover every wizard step with one schema, and why changing step means constructing a new form instance, not mutating ruleSets."
 ---
 
 # RuleSets for multi-step wizards

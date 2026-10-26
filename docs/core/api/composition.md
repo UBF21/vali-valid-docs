@@ -1,6 +1,7 @@
 ---
 title: "API reference — Composition"
 sidebar_position: 3
+description: "Exact signatures for union, discriminatedUnion, intersection, lazy, preprocess, coerce, when(), switchOn(), and JSON Schema/OpenAPI export."
 ---
 
 # API reference — Composition

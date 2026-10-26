@@ -1,6 +1,7 @@
 ---
 title: "Coming from Zod"
 sidebar_position: 3
+description: "A method-by-method mapping from Zod's API to vali-valid, plus the Severity, RuleSets, and FormController features Zod has no equivalent for."
 ---
 
 # Coming from Zod

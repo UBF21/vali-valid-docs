@@ -1,6 +1,7 @@
 ---
 title: "Adaptadores de servidor"
 sidebar_position: 9
+description: "El contrato de validación compartido entre los 6 adaptadores de servidor — Express, Fastify, Koa, Hapi, Node http y NestJS — más coerción de query strings."
 ---
 
 # Adaptadores de servidor

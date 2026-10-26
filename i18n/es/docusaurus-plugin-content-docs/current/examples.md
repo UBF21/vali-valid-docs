@@ -1,6 +1,7 @@
 ---
 title: "Ejemplos"
 sidebar_position: 1
+description: "Los ejemplos interactivos ejecutables llegan pronto — mientras tanto, cada guía ya incluye muestras de código funcionales para copiar."
 ---
 
 # Ejemplos

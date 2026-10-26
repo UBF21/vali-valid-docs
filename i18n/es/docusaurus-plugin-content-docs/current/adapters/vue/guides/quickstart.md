@@ -1,6 +1,7 @@
 ---
 title: "Inicio rápido"
 sidebar_position: 1
+description: "Instalá vali-valid-vue y conectá form/errors/handleChange/handleSubmit del composable useValiValid en un formulario de login con Composition API."
 ---
 
 # Inicio rápido

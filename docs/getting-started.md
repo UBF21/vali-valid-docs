@@ -1,6 +1,7 @@
 ---
 title: "Getting Started"
 sidebar_position: 1
+description: "Pick the right vali-valid package for your stack — core only, or paired with the React, Vue, Svelte, or Angular adapter."
 ---
 
 # Getting Started

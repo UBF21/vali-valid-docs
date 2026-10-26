@@ -1,6 +1,7 @@
 ---
 title: "Async validation"
 sidebar_position: 2
+description: "Writing async refine() rules, debouncing them with debounceMs, and how useValiValid's per-field epoch guard discards stale out-of-order results."
 ---
 
 # Async validation

@@ -1,6 +1,7 @@
 ---
 title: "Warnings"
 sidebar_position: 5
+description: "Checks tagged severity: 'warning'/'info' surface in a separate warnings state that never blocks isValid, plus the errors vs. warnings shape difference."
 ---
 
 # Warnings

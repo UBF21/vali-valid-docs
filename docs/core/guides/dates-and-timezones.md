@@ -1,6 +1,7 @@
 ---
 title: "Dates and timezones"
 sidebar_position: 6
+description: "Every date validator, calendar-aware checks like minAge() and isWeekday(), and how the IANA options.timezone resolution order works."
 ---
 
 # Dates and timezones

@@ -1,6 +1,7 @@
 ---
 title: "Problem Details (RFC 7807)"
 sidebar_position: 7
+description: "Opting every server adapter into RFC 7807 ProblemDetails error responses instead of the plain errors body."
 ---
 
 # Problem Details (RFC 7807)

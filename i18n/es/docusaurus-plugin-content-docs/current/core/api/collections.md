@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — Collections"
 sidebar_position: 2
+description: "Firmas exactas de object(), array(), tuple(), record(), set() y map() — pick/omit/extend/merge/partial y checks de longitud de array."
 ---
 
 # Referencia de API — Collections

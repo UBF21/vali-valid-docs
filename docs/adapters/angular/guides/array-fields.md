@@ -1,6 +1,7 @@
 ---
 title: "Array fields: live item validation before committing"
 sidebar_position: 6
+description: "Validate an add-tag input's candidate value with validateArrayItem()/validateArrayItemAsync() before pushing it into a FormArray."
 ---
 
 # Array fields: live item validation before committing

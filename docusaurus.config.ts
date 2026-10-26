@@ -55,6 +55,19 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        // Index both locales' docs content (blog is disabled site-wide).
+        language: ['en', 'es'],
+        indexDocs: true,
+        indexBlog: false,
+        indexPages: false,
+      },
+    ],
+  ],
+
   themeConfig: {
     // Vali-Valid branded social card
     image: 'img/social-card.png',
@@ -81,7 +94,14 @@ const config: Config = {
       links: [
         {
           title: 'Docs',
-          items: [{label: 'Getting Started', to: '/docs/getting-started'}],
+          items: [
+            {label: 'Getting Started', to: '/docs/getting-started'},
+            {label: 'Core', to: '/docs/core/guides/quickstart'},
+            {label: 'React', to: '/docs/adapters/react/guides/quickstart'},
+            {label: 'Vue', to: '/docs/adapters/vue/guides/quickstart'},
+            {label: 'Svelte', to: '/docs/adapters/svelte/guides/quickstart'},
+            {label: 'Angular', to: '/docs/adapters/angular/guides/quickstart'},
+          ],
         },
         {
           title: 'Packages',

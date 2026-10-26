@@ -1,6 +1,7 @@
 ---
 title: "Quickstart"
 sidebar_position: 1
+description: "Install vali-valid-react, define a schema, and wire useValiValid's form/errors/handleChange/handleSubmit into a login form."
 ---
 
 # Quickstart

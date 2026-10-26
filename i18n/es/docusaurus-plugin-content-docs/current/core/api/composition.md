@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — Composition"
 sidebar_position: 3
+description: "Firmas exactas de union, discriminatedUnion, intersection, lazy, preprocess, coerce, when(), switchOn() y el export a JSON Schema/OpenAPI."
 ---
 
 # Referencia de API — Composition

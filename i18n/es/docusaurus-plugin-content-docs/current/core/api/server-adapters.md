@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — Server adapters"
 sidebar_position: 7
+description: "Tipos y firmas exactas de los adaptadores de validación para Express, Fastify, Koa, Hapi, Node http crudo y NestJS."
 ---
 
 # Referencia de API — Server adapters

@@ -1,6 +1,7 @@
 ---
 title: "Stores vs. runas"
 sidebar_position: 2
+description: "Los stores de Svelte de createValiValid vs. el objeto de runas de Svelte 5 de useValiValid — mismo motor, distinto modelo de reactividad, y por qué nunca desestructurar runas."
 ---
 
 # Stores vs. runas

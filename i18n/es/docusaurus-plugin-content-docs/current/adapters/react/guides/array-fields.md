@@ -1,6 +1,7 @@
 ---
 title: "Campos de array — validar un item a la vez"
 sidebar_position: 5
+description: "Usá validateArrayItem()/validateArrayItemAsync() para chequear un valor de borrador contra solo el schema del item, sin disparar las reglas del array completo."
 ---
 
 # Campos de array — validar un item a la vez

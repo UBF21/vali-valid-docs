@@ -1,6 +1,7 @@
 ---
 title: "API reference — FormController"
 sidebar_position: 6
+description: "Every FormController and createStaleGuard method — validateField, validateArrayItem, their async/warning variants, and flatten()."
 ---
 
 # API reference — FormController

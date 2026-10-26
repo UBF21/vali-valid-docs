@@ -1,6 +1,7 @@
 ---
 title: "RuleSets & multi-step wizards"
 sidebar_position: 3
+description: "Pass the same ruleSets to toFormGroup() and getTypedValue() for a multi-step wizard, so a later step's tagged checks never resurface early."
 ---
 
 # RuleSets & multi-step wizards

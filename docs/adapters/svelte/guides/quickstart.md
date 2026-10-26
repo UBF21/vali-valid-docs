@@ -1,6 +1,7 @@
 ---
 title: "Quickstart"
 sidebar_position: 1
+description: "Install vali-valid-svelte and pick createValiValid (stores, Svelte 3/4) vs. useValiValid (Svelte 5 runes) for your first login form."
 ---
 
 # Quickstart

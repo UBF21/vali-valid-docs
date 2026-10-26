@@ -1,6 +1,7 @@
 ---
 title: "Warnings — non-blocking severity"
 sidebar_position: 4
+description: "Tag a check with severity: 'warning' so it lands in useValiValid's separate warnings state instead of blocking errors or handleSubmit()."
 ---
 
 # Warnings — non-blocking severity

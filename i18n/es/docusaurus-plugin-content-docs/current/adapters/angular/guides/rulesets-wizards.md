@@ -1,6 +1,7 @@
 ---
 title: "RuleSets y wizards multi-paso"
 sidebar_position: 3
+description: "Pasá el mismo ruleSets a toFormGroup() y a getTypedValue() en un wizard multi-paso, para que un check etiquetado de un paso futuro nunca resurja antes de tiempo."
 ---
 
 # RuleSets y wizards multi-paso

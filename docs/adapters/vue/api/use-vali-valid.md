@@ -1,6 +1,7 @@
 ---
 title: "`useValiValid()`"
 sidebar_position: 1
+description: "Every option and returned reactive property/method of the Vue useValiValid() composable, with exact types and mount/unmount lifecycle behavior."
 ---
 
 # `useValiValid()`

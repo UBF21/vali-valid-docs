@@ -1,6 +1,7 @@
 ---
 title: "Warnings no bloqueantes"
 sidebar_position: 4
+description: "Por qué severity: 'warning' no puede vivir en control.errors de Angular, y cómo llamar getFieldWarnings()/getFieldWarningsAsync() vos mismo."
 ---
 
 # Warnings no bloqueantes

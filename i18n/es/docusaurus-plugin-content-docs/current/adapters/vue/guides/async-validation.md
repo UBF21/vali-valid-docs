@@ -1,6 +1,7 @@
 ---
 title: "Validación async"
 sidebar_position: 2
+description: "Checks refine() async, debounceMs, y los dos contadores de epoch (global y por campo) que usa useValiValid para evitar que un resultado viejo pise uno nuevo."
 ---
 
 # Validación async

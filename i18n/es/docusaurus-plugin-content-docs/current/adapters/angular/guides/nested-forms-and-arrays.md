@@ -1,6 +1,7 @@
 ---
 title: "Formularios y arrays anidados"
 sidebar_position: 5
+description: "Cómo toFormGroup() recorre schemas de object/array anidados hacia FormGroups/FormArrays anidados, checks de contenedor, y la limitación de when() en items de array."
 ---
 
 # Formularios y arrays anidados

@@ -1,6 +1,7 @@
 ---
 title: "Referencia de API — i18n y configuración"
 sidebar_position: 8
+description: "Firmas de setLocale, addLocale/extendLocale, el DisplayNameResolver, el timezone por defecto y el registro de validadores custom."
 ---
 
 # Referencia de API — i18n y configuración

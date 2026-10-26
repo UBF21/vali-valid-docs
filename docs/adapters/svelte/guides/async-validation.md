@@ -1,6 +1,7 @@
 ---
 title: "Async validation"
 sidebar_position: 3
+description: "Async refine() checks, the debounceMs option, and the field/global epoch staleness guard that stops an out-of-order async response winning."
 ---
 
 # Async validation

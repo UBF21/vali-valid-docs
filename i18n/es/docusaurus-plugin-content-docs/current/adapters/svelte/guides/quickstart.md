@@ -1,6 +1,7 @@
 ---
 title: "Inicio rápido"
 sidebar_position: 1
+description: "Instalá vali-valid-svelte y elegí entre createValiValid (stores, Svelte 3/4) o useValiValid (runas de Svelte 5) para tu primer formulario de login."
 ---
 
 # Inicio rápido

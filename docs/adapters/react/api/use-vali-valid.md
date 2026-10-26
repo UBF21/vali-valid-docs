@@ -1,6 +1,7 @@
 ---
 title: "`useValiValid()` API reference"
 sidebar_position: 1
+description: "Every useValiValid() option and returned state/method, with exact types — form, errors, warnings, handleSubmit, validateArrayItem, and more."
 ---
 
 # `useValiValid()` API reference

@@ -1,0 +1,66 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.docsSidebar.category.Core": {
+    "message": "Core",
+    "description": "The label for category 'Core' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.core-guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.core-api": {
+    "message": "Referencia de API",
+    "description": "The label for category 'API Reference' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.React": {
+    "message": "React",
+    "description": "The label for category 'React' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.react-guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.react-api": {
+    "message": "Referencia de API",
+    "description": "The label for category 'API Reference' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Vue": {
+    "message": "Vue",
+    "description": "The label for category 'Vue' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.vue-guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.vue-api": {
+    "message": "Referencia de API",
+    "description": "The label for category 'API Reference' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Svelte": {
+    "message": "Svelte",
+    "description": "The label for category 'Svelte' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.svelte-guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.svelte-api": {
+    "message": "Referencia de API",
+    "description": "The label for category 'API Reference' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Angular": {
+    "message": "Angular",
+    "description": "The label for category 'Angular' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.angular-guides": {
+    "message": "Guías",
+    "description": "The label for category 'Guides' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.angular-api": {
+    "message": "Referencia de API",
+    "description": "The label for category 'API Reference' in sidebar 'docsSidebar'"
+  }
+}

@@ -42,7 +42,7 @@ export default function CreatedBy(): ReactNode {
           <Link
             className={styles.createdByLink}
             to="https://github.com/UBF21/Vali-Valid"
-            aria-label="Vali-Valid on GitHub"
+            aria-label="UBF21/Vali-Valid on GitHub"
           >
             <GithubIcon />
             UBF21/Vali-Valid

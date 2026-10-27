@@ -11,7 +11,7 @@ import {
   Network,
   Server,
 } from 'lucide-react';
-import {translate} from '@docusaurus/Translate';
+import Translate, {translate} from '@docusaurus/Translate';
 import styles from './styles.module.css';
 import useScrollReveal from './useScrollReveal';
 
@@ -35,6 +35,11 @@ export default function FeatureGrid(): ReactNode {
   const features = useFeatures();
   return (
     <section className={styles.featureSection}>
+      <h2 className={styles.sectionTitle}>
+        <Translate id="homepage.features.sectionTitle" description="Section heading above the feature-grid cards">
+          Built in, not bolted on
+        </Translate>
+      </h2>
       <div className={styles.featureGrid} ref={gridRef}>
         {features.map((f) => (
           <div key={f.id} className={styles.featureCard}>

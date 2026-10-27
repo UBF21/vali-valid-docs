@@ -1,4 +1,8 @@
 {
+  "homepage.features.sectionTitle": {
+    "message": "Incluido de fábrica, no pegado con cinta",
+    "description": "Section heading above the feature-grid cards"
+  },
   "homepage.meta.description": {
     "message": "Validación de schemas para TypeScript — React, Vue, Svelte, Angular y 6 frameworks de servidor",
     "description": "Homepage <head> meta description"

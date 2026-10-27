@@ -143,6 +143,15 @@
   font-family: var(--ifm-font-family-monospace);
 }
 .codeWindow :global(.theme-code-block) { margin: 0; border-radius: 0; }
+/* The translated error-comment line (and long ES strings) can exceed the hero
+   code column's width — Infima's pre has overflow-x: auto by default, which
+   shows a horizontal scrollbar inside the window instead of wrapping. Force
+   wrap, same fix already applied to the quickstart card's pre above. */
+.codeWindow :global(pre) {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+}
 .errorCallout {
   display: flex;
   align-items: center;
@@ -259,6 +268,19 @@
   margin-bottom: 0.75rem;
 }
 .featureSection { max-width: 1200px; margin: 4rem auto; padding: 0 2rem; }
+/* Visually hidden but still reachable by screen readers — used to give the
+   count-up stat numbers a stable final-value text alternative. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 .featureGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

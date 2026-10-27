@@ -31,19 +31,22 @@ export default function StatBar(): ReactNode {
   return (
     <div className={styles.statBar} ref={barRef}>
       <div className={styles.statItem}>
-        <div className={styles.statValue}>{validators}+</div>
+        <div className={styles.statValue} aria-hidden="true">{validators}+</div>
+        <span className={styles.srOnly}>60+</span>
         <div className={styles.statLabel}>
           <Translate id="homepage.stats.validators" description="Stat-bar label for the validators count">Validators</Translate>
         </div>
       </div>
       <div className={styles.statItem}>
-        <div className={styles.statValue}>{locales}</div>
+        <div className={styles.statValue} aria-hidden="true">{locales}</div>
+        <span className={styles.srOnly}>5</span>
         <div className={styles.statLabel}>
           <Translate id="homepage.stats.locales" description="Stat-bar label for the locales count">Locales</Translate>
         </div>
       </div>
       <div className={styles.statItem}>
-        <div className={styles.statValue}>{frontendAdapters} + {serverAdapters}</div>
+        <div className={styles.statValue} aria-hidden="true">{frontendAdapters} + {serverAdapters}</div>
+        <span className={styles.srOnly}>4 + 6</span>
         <div className={styles.statLabel}>
           <Translate id="homepage.stats.adapters" description="Stat-bar label for frontend + server adapters count">Frontend + Server adapters</Translate>
         </div>

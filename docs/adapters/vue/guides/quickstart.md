@@ -111,4 +111,4 @@ const { form, errors, handleChange, handleSubmit } = useValiValid({
 ```
 
 Next: [Async validation](/docs/adapters/vue/guides/async-validation) for server-side checks like "is this username
-taken".
+taken". For the schema model `useValiValid` wraps — chaining, mutation, `parse` vs. `safeParse` — see Core's [Core concepts](/docs/core/guides/core-concepts) guide.

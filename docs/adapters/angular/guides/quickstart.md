@@ -85,6 +85,7 @@ never Angular's loosely-typed `form.value`.
 
 ## Next steps
 
+- [Core concepts](/docs/core/guides/core-concepts) — the schema model `toFormGroup()`/`getTypedValue()` wrap: chaining, mutation, `parse` vs. `safeParse`.
 - [Architecture](/docs/adapters/angular/guides/architecture) — why this package is bridge functions, not a form-state
   library, and the validator-splitting it does internally.
 - [Nested forms and arrays](/docs/adapters/angular/guides/nested-forms-and-arrays)

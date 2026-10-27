@@ -90,3 +90,7 @@ export class SignupWizardComponent implements OnInit {
 - Reconstruir el formulario con `toFormGroup()` otra vez (como en `goToStep2()` arriba) al
   cambiar de paso es la forma más simple de cambiar qué `ruleSets` están activos; pasá `initial`
   con el `getRawValue()` actual para que el usuario no pierda lo que ya escribió.
+
+## Por dónde seguir
+
+Para la explicación completa de RuleSets — sintaxis de etiquetado, cómo se combinan con `.pick()`/`.omit()`/`.partial()`, y el caso de uso de "actualización parcial" fuera de los wizards — mirá la guía de [RuleSets](/docs/core/guides/rulesets) de Core.

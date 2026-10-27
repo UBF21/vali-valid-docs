@@ -90,3 +90,7 @@ automáticamente el estado `form` de la instancia anterior.
 `isValid` refleja solo los checks que están actualmente permitidos (checks sin etiqueta + los
 `ruleSets` activos) — un campo cuya única regla de validación pertenece al rule set de un paso
 *posterior* se trata como válido hasta que ese rule set se incluya.
+
+## Por dónde seguir
+
+Para la explicación completa de RuleSets — sintaxis de etiquetado, cómo se combinan con `.pick()`/`.omit()`/`.partial()`, y el caso de uso de "actualización parcial" fuera de los wizards — mirá la guía de [RuleSets](/docs/core/guides/rulesets) de Core.

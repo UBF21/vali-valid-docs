@@ -73,3 +73,7 @@ one (`result.error.warnings`) — Severity is independent of overall pass/fail.
 
 Use `getFieldWarningsAsync()` — same signature, returns a `Promise<string[]>` — when the field's
 schema (or a sibling it depends on) has async rules.
+
+## Where to go next
+
+Warnings are this package's surface of `vali-valid`'s Severity feature — for the full explanation (the `'warning'`/`'info'` distinction, and how a check's severity affects `safeParse()`'s overall result), see Core's [Severity](/docs/core/guides/severity) guide.

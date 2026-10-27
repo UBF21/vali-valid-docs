@@ -65,3 +65,7 @@ Si querés mostrar un warning al momento del envío sin bloquear (por ejemplo, u
 ## Cuándo se actualiza `warnings`
 
 Mismo ciclo de vida que `errors`: se completa con `handleChange`/`handleBlur` (el que esté configurado para validar), y con `validate()`/`handleSubmit()` para el formulario completo. `reset()` limpia ambos.
+
+## Por dónde seguir
+
+Los warnings son la superficie a nivel de hook de la feature de Severity de `vali-valid` — para la explicación completa (la distinción entre `'warning'`/`'info'`, y cómo la severidad de un check afecta el resultado global de `safeParse()`), mirá la guía de [Severity](/docs/core/guides/severity) de Core.

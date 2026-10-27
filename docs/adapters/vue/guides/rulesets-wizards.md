@@ -88,3 +88,7 @@ parent, or pass them in via `initial` on remount).
 
 For most wizards, Option A is the lazier and correct choice — reach for Option B only when rule
 sets genuinely must not overlap.
+
+## Where to go next
+
+For the full explanation of RuleSets — tagging syntax, how they combine with `.pick()`/`.omit()`/`.partial()`, and the non-wizard "partial update" use case — see Core's [RuleSets](/docs/core/guides/rulesets) guide.

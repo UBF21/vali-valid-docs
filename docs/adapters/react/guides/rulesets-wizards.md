@@ -84,3 +84,7 @@ If your wizard needs the form state to survive across steps (not just the valida
 ## Running every step's rules together
 
 When the wizard is done and you want to validate the *entire* form before final submit, create (or reuse, on the last step) a `useValiValid` instance with no `ruleSets` restriction — untagged checks and every step's tagged checks all run.
+
+## Where to go next
+
+For the full explanation of RuleSets — tagging syntax, how they combine with `.pick()`/`.omit()`/`.partial()`, and the non-wizard "partial update" use case — see Core's [RuleSets](/docs/core/guides/rulesets) guide.

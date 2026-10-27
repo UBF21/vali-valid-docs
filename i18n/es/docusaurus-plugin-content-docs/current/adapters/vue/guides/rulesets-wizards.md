@@ -89,3 +89,7 @@ estado en memoria entre remounts salvo que lo persistas vos mismo (p. ej. subir 
 
 Para la mayoría de los wizards, la Opción A es la elección más perezosa y correcta — recurrí a la
 Opción B solo cuando los rule sets de verdad no deben superponerse.
+
+## Por dónde seguir
+
+Para la explicación completa de RuleSets — sintaxis de etiquetado, cómo se combinan con `.pick()`/`.omit()`/`.partial()`, y el caso de uso de "actualización parcial" fuera de los wizards — mirá la guía de [RuleSets](/docs/core/guides/rulesets) de Core.

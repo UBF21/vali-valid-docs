@@ -105,3 +105,7 @@ intrínseco a necesitar contexto de todo el objeto en primer lugar: no hay forma
 campo un validador aislado y auto-reparable sin arriesgarse a un resultado incorrecto por falta
 de datos de sus hermanos — exactamente la clase de bug que la propia implementación de `.when()`
 ya estaba construida para evitar.
+
+## Por dónde seguir
+
+Este enfoque de "funciones puente, no una librería de estado de formulario" es la instancia específica de Angular de un patrón compartido por todos los adaptadores frontend de `vali-valid` — mirá la guía de [Forms and frontend adapters](/docs/core/guides/forms-and-frontend-adapters) de Core para ver cómo el `FormController` agnóstico de framework sostiene a React/Vue/Svelte en cambio.

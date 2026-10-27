@@ -87,3 +87,7 @@ export class SignupWizardComponent implements OnInit {
 - Rebuilding the form via `toFormGroup()` again (as in `goToStep2()` above) when moving steps is
   the simplest way to change which `ruleSets` are live; pass `initial` with the current
   `getRawValue()` so the user doesn't lose what they already typed.
+
+## Where to go next
+
+For the full explanation of RuleSets — tagging syntax, how they combine with `.pick()`/`.omit()`/`.partial()`, and the non-wizard "partial update" use case — see Core's [RuleSets](/docs/core/guides/rulesets) guide.

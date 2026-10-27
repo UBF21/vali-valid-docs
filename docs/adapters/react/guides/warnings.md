@@ -65,3 +65,7 @@ If you want to surface a warning at submit time without blocking (e.g. a confirm
 ## When `warnings` updates
 
 Same lifecycle as `errors`: populated by `handleChange`/`handleBlur` (whichever one is configured to validate), and by `validate()`/`handleSubmit()` for the whole form. `reset()` clears both.
+
+## Where to go next
+
+Warnings are the hook-level surface of `vali-valid`'s Severity feature — for the full explanation (the `'warning'`/`'info'` distinction, and how a check's severity affects `safeParse()`'s overall result), see Core's [Severity](/docs/core/guides/severity) guide.

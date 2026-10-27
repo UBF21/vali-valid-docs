@@ -89,6 +89,7 @@ Algunas cosas a notar:
 
 ## 5. Por dónde seguir
 
+- [Core concepts](/docs/core/guides/core-concepts) — el modelo de schema que envuelve `useValiValid`: chaining, mutación, `parse` vs. `safeParse`.
 - [Validación asíncrona](/docs/adapters/react/guides/async-validation) — debounce y seguridad ante respuestas obsoletas para checks del servidor.
 - [RuleSets para wizards](/docs/adapters/react/guides/rulesets-wizards) — limitar la validación a un formulario de varios pasos.
 - [Warnings](/docs/adapters/react/guides/warnings) — mensajes no bloqueantes junto a `errors`.

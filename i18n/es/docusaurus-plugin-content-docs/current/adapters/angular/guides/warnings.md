@@ -74,3 +74,7 @@ fallido (`result.error.warnings`) — Severity es independiente del éxito/fallo
 
 Usá `getFieldWarningsAsync()` — misma firma, devuelve un `Promise<string[]>` — cuando el schema
 del campo (o un hermano del que depende) tenga reglas async.
+
+## Por dónde seguir
+
+Los warnings son la superficie de este paquete para la feature de Severity de `vali-valid` — para la explicación completa (la distinción entre `'warning'`/`'info'`, y cómo la severidad de un check afecta el resultado global de `safeParse()`), mirá la guía de [Severity](/docs/core/guides/severity) de Core.

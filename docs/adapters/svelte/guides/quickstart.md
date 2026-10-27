@@ -98,6 +98,7 @@ silently (see [Stores vs. runes](/docs/adapters/svelte/guides/stores-vs-runes)).
 
 ## Next
 
+- [Core concepts](/docs/core/guides/core-concepts) — the schema model both entry points wrap: chaining, mutation, `parse` vs. `safeParse`.
 - [Stores vs. runes](/docs/adapters/svelte/guides/stores-vs-runes) — the reactivity difference in depth
 - [Async validation](/docs/adapters/svelte/guides/async-validation) — server-side checks with debounce
 - [RuleSets for multi-step wizards](/docs/adapters/svelte/guides/rulesets-wizards) — multi-step forms

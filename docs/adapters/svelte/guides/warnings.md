@@ -61,3 +61,7 @@ a shared rendering helper for both.
 Both errors and warnings for a field are written from the **same** validation result in a single
 internal update (`setFieldResult()`), whether the check was sync or async — so you never observe
 `errors` and `warnings` momentarily out of sync with each other for the same field.
+
+## Where to go next
+
+Warnings are this adapter's surface of `vali-valid`'s Severity feature — for the full explanation (the `'warning'`/`'info'` distinction, and how a check's severity affects `safeParse()`'s overall result), see Core's [Severity](/docs/core/guides/severity) guide.

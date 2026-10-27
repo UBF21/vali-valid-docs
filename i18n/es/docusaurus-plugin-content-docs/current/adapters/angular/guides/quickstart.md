@@ -85,6 +85,7 @@ válido — nunca el `form.value` sin tipar de Angular.
 
 ## Siguientes pasos
 
+- [Core concepts](/docs/core/guides/core-concepts) — el modelo de schema que envuelven `toFormGroup()`/`getTypedValue()`: chaining, mutación, `parse` vs. `safeParse`.
 - [Arquitectura](/docs/adapters/angular/guides/architecture) — por qué este paquete son funciones puente, no una librería
   de estado de formulario, y la separación de validadores que hace internamente.
 - [Formularios y arrays anidados](/docs/adapters/angular/guides/nested-forms-and-arrays)

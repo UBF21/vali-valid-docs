@@ -89,6 +89,7 @@ A few things to note:
 
 ## 5. Where to go next
 
+- [Core concepts](/docs/core/guides/core-concepts) — the schema model `useValiValid` wraps: chaining, mutation, `parse` vs. `safeParse`.
 - [Async validation](/docs/adapters/react/guides/async-validation) — debounce and staleness safety for server-side checks.
 - [RuleSets for wizards](/docs/adapters/react/guides/rulesets-wizards) — scoping validation to a multi-step form.
 - [Warnings](/docs/adapters/react/guides/warnings) — non-blocking messages alongside `errors`.

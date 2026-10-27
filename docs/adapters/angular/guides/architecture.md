@@ -99,3 +99,7 @@ affected, not every field in the form), and it's intrinsic to needing whole-obje
 first place: there is no way to give such a field an isolated, self-healing validator without
 risking a wrong result from missing sibling data — the exact bug class `.when()`'s internal
 implementation was already built to avoid.
+
+## Where to go next
+
+This "bridge functions, not a form-state library" framing is the Angular-specific instance of a pattern shared by every `vali-valid` frontend adapter — see Core's [Forms and frontend adapters](/docs/core/guides/forms-and-frontend-adapters) guide for how the framework-agnostic `FormController` underlies React/Vue/Svelte instead.

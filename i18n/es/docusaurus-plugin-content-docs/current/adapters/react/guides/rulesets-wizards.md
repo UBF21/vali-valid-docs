@@ -84,3 +84,7 @@ Si tu wizard necesita que el estado del formulario sobreviva entre pasos (no sol
 ## Correr las reglas de todos los pasos juntas
 
 Cuando el wizard termina y querés validar el formulario *completo* antes del envío final, creá (o reusá, en el último paso) una instancia de `useValiValid` sin restricción de `ruleSets` — corren todos los checks sin etiqueta y todos los checks etiquetados de cada paso.
+
+## Por dónde seguir
+
+Para la explicación completa de RuleSets — sintaxis de etiquetado, cómo se combinan con `.pick()`/`.omit()`/`.partial()`, y el caso de uso de "actualización parcial" fuera de los wizards — mirá la guía de [RuleSets](/docs/core/guides/rulesets) de Core.

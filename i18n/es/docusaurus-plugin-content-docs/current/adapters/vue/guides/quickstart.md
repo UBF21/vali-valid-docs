@@ -111,4 +111,4 @@ const { form, errors, handleChange, handleSubmit } = useValiValid({
 ```
 
 Siguiente: [Validación async](/docs/adapters/vue/guides/async-validation) para chequeos del lado del servidor como
-"¿este username ya está tomado?".
+"¿este username ya está tomado?". Para el modelo de schema que envuelve `useValiValid` — chaining, mutación, `parse` vs. `safeParse` — mirá la guía de [Core concepts](/docs/core/guides/core-concepts) de Core.

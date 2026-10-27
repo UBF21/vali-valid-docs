@@ -64,3 +64,7 @@ Tanto los errors como los warnings de un campo se escriben desde el **mismo** re
 validación en una única actualización interna (`setFieldResult()`), sea el check sync o async —
 así que nunca vas a observar `errors` y `warnings` momentáneamente desincronizados entre sí para
 el mismo campo.
+
+## Por dónde seguir
+
+Los warnings son la superficie de este adaptador para la feature de Severity de `vali-valid` — para la explicación completa (la distinción entre `'warning'`/`'info'`, y cómo la severidad de un check afecta el resultado global de `safeParse()`), mirá la guía de [Severity](/docs/core/guides/severity) de Core.

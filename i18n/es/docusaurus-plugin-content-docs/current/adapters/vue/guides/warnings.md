@@ -72,3 +72,7 @@ const onSubmit = handleSubmit(async (values) => {
   await api.save(values);
 });
 ```
+
+## Por dónde seguir
+
+Los warnings son la superficie a nivel de composable de la feature de Severity de `vali-valid` — para la explicación completa (la distinción entre `'warning'`/`'info'`, y cómo la severidad de un check afecta el resultado global de `safeParse()`), mirá la guía de [Severity](/docs/core/guides/severity) de Core.

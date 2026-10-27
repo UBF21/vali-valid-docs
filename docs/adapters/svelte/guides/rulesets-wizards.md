@@ -87,3 +87,7 @@ state automatically.
 `isValid` reflects only the checks that are currently allowed to run (untagged checks + whichever
 `ruleSets` are active) — a field whose only validation rule belongs to a *later* step's rule set is
 treated as passing until that rule set is included.
+
+## Where to go next
+
+For the full explanation of RuleSets — tagging syntax, how they combine with `.pick()`/`.omit()`/`.partial()`, and the non-wizard "partial update" use case — see Core's [RuleSets](/docs/core/guides/rulesets) guide.

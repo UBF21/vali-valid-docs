@@ -1,11 +1,23 @@
 import type {ReactNode} from 'react';
 import {useState} from 'react';
 import Link from '@docusaurus/Link';
+import Translate, {translate} from '@docusaurus/Translate';
 import CodeBlock from '@theme/CodeBlock';
 import ParticleField from './ParticleField';
 import styles from './styles.module.css';
 
-const QUICKSTART_CODE = `import { vv } from 'vali-valid';
+// Schema code stays in English — code identifiers/keywords are conventionally
+// untranslated (see i18n/es/.../core-concepts.md precedent). Only the
+// comment's prose and the error-message STRING content (user-facing copy,
+// not a code identifier) flip to Spanish per locale.
+function buildQuickstartCode(): string {
+  const comment = translate({
+    id: 'homepage.hero.code.comment',
+    message: "// { email: ['Does not have email format.'], password: [...] }",
+    description:
+      'Comment line inside the hero code panel showing the shape of a validation error (translate the error message text, keep it as a JS comment)',
+  });
+  return `import { vv } from 'vali-valid';
 
 const LoginSchema = vv.object({
   email: vv.string().email(),
@@ -15,8 +27,9 @@ const LoginSchema = vv.object({
 const result = LoginSchema.safeParse({ email: 'bad', password: '123' });
 if (!result.success) {
   console.log(result.error.flatten());
-  // { email: ['Does not have email format.'], password: [...] }
+  ${comment}
 }`;
+}
 
 const INSTALL_COMMAND = 'npm install vali-valid';
 
@@ -32,7 +45,15 @@ function CopyButton({text}: {text: string}): ReactNode {
         setTimeout(() => setCopied(false), 1500);
       }}
     >
-      {copied ? '✓ Copied' : '⧉ Copy'}
+      {copied ? (
+        <Translate id="homepage.hero.copyButton.copied" description="Hero copy-button label after a successful copy">
+          ✓ Copied
+        </Translate>
+      ) : (
+        <Translate id="homepage.hero.copyButton.copy" description="Hero copy-button default label">
+          ⧉ Copy
+        </Translate>
+      )}
     </button>
   );
 }
@@ -40,13 +61,19 @@ function CopyButton({text}: {text: string}): ReactNode {
 function HeroCopy(): ReactNode {
   return (
     <div className={`${styles.heroCopy} ${styles.fadeInUp}`}>
-      <span className={styles.versionPill}>v4.7.4 · 60+ validators · 0 deps</span>
+      <span className={styles.versionPill}>
+        <Translate id="homepage.hero.versionPill" description="Hero version/stat pill, e.g. 'v4.7.4 · 60+ validators · 0 deps'">
+          v4.7.4 · 60+ validators · 0 deps
+        </Translate>
+      </span>
       <h1 className={styles.heroTitle}>
         Vali<span className={styles.heroTitleAccent}>-Valid</span>
       </h1>
       <p className={styles.heroTagline}>
-        Schema validation for TypeScript — a Zod-style API, 4 first-party frontend adapters,
-        6 first-party server adapters, zero runtime dependencies.
+        <Translate id="homepage.hero.tagline" description="Hero tagline on the homepage">
+          Schema validation for TypeScript — a Zod-style API, 4 first-party frontend adapters,
+          6 first-party server adapters, zero runtime dependencies.
+        </Translate>
       </p>
       <div className={styles.frameworkBadges}>
         <Link to="/docs/adapters/react/guides/quickstart" className={styles.badge} data-framework="react">React</Link>
@@ -57,10 +84,14 @@ function HeroCopy(): ReactNode {
       </div>
       <div className={styles.heroCtas}>
         <Link className={styles.ctaPrimary} to="/docs/getting-started">
-          Get Started →
+          <Translate id="homepage.hero.cta.getStarted" description="Hero primary CTA button">
+            Get Started →
+          </Translate>
         </Link>
         <Link className={styles.ctaSecondary} href="https://www.npmjs.com/package/vali-valid">
-          npm package
+          <Translate id="homepage.hero.cta.npmPackage" description="Hero secondary CTA button linking to the npm package">
+            npm package
+          </Translate>
         </Link>
       </div>
       <div className={styles.installBox}>
@@ -72,6 +103,12 @@ function HeroCopy(): ReactNode {
 }
 
 function HeroCodePanel(): ReactNode {
+  const quickstartCode = buildQuickstartCode();
+  const errorMessage = translate({
+    id: 'homepage.hero.code.errorMessage',
+    message: 'Does not have email format.',
+    description: 'Error-message string shown in the hero error callout under the code panel (matches the email validator message)',
+  });
   return (
     <div className={`${styles.heroCode} ${styles.fadeInUp}`}>
       <div className={styles.codeWindow}>
@@ -82,13 +119,13 @@ function HeroCodePanel(): ReactNode {
             <span className={styles.dotGreen} />
           </div>
           <span className={styles.codeWindowFilename}>login.ts</span>
-          <CopyButton text={QUICKSTART_CODE} />
+          <CopyButton text={quickstartCode} />
         </div>
-        <CodeBlock language="ts">{QUICKSTART_CODE}</CodeBlock>
+        <CodeBlock language="ts">{quickstartCode}</CodeBlock>
       </div>
       <div className={styles.errorCallout}>
         <span className={styles.errorDot} />
-        <code>errors.email → [&quot;Does not have email format.&quot;]</code>
+        <code>errors.email → [&quot;{errorMessage}&quot;]</code>
       </div>
     </div>
   );

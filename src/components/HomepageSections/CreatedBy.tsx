@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import Translate from '@docusaurus/Translate';
 import {siGithub} from 'simple-icons';
 import styles from './styles.module.css';
 
@@ -28,8 +29,15 @@ export default function CreatedBy(): ReactNode {
         />
         <div className={styles.createdByBody}>
           <p className={styles.createdByText}>
-            Built and maintained by{' '}
-            <Link to="https://github.com/UBF21">Felipe Rafael Montenegro Morriberon</Link>
+            <Translate
+              id="homepage.createdBy.text"
+              description="'Built and maintained by' sentence, with {author} filled in by the Link below"
+              values={{
+                author: <Link to="https://github.com/UBF21">Felipe Rafael Montenegro Morriberon</Link>,
+              }}
+            >
+              {'Built and maintained by {author}'}
+            </Translate>
           </p>
           <Link
             className={styles.createdByLink}

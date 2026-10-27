@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Layout from '@theme/Layout';
+import {translate} from '@docusaurus/Translate';
 import Hero from '@site/src/components/HomepageSections/Hero';
 import StatBar from '@site/src/components/HomepageSections/StatBar';
 import QuickstartSteps from '@site/src/components/HomepageSections/QuickstartSteps';
@@ -13,7 +14,11 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Vali-Valid"
-      description="Schema validation for TypeScript — React, Vue, Svelte, Angular & 6 server frameworks"
+      description={translate({
+        id: 'homepage.meta.description',
+        message: 'Schema validation for TypeScript — React, Vue, Svelte, Angular & 6 server frameworks',
+        description: 'Homepage <head> meta description',
+      })}
     >
       <Hero />
       <main>

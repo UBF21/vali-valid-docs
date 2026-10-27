@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import Translate from '@docusaurus/Translate';
 import {Waves} from 'lucide-react';
 import {siExpress, siFastify, siKoa, siNestjs, siNodedotjs} from 'simple-icons';
 import styles from './styles.module.css';
@@ -31,7 +32,11 @@ export default function ServerAdapters(): ReactNode {
   const gridRef = useScrollReveal<HTMLDivElement>(styles.serverCard);
   return (
     <section className={styles.serverSection}>
-      <h2 className={styles.sectionTitle}>6 server adapters, first-party</h2>
+      <h2 className={styles.sectionTitle}>
+        <Translate id="homepage.serverAdapters.title" description="Server adapters section title">
+          6 server adapters, first-party
+        </Translate>
+      </h2>
       <div className={styles.serverGrid} ref={gridRef}>
         {ADAPTERS.map((a) => (
           <Link

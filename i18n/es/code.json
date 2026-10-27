@@ -1,0 +1,576 @@
+{
+  "homepage.meta.description": {
+    "message": "Validación de schemas para TypeScript — React, Vue, Svelte, Angular y 6 frameworks de servidor",
+    "description": "Homepage <head> meta description"
+  },
+  "homepage.createdBy.text": {
+    "message": "Hecho y mantenido por {author}",
+    "description": "'Built and maintained by' sentence, with {author} filled in by the Link below"
+  },
+  "homepage.explore.gettingStarted.title": {
+    "message": "Primeros pasos",
+    "description": "Explore card title"
+  },
+  "homepage.explore.gettingStarted.body": {
+    "message": "Orientate en todo el ecosistema",
+    "description": "Explore card body"
+  },
+  "homepage.explore.core.body": {
+    "message": "Schemas, RuleSets, Severity, fechas",
+    "description": "Explore card body"
+  },
+  "homepage.explore.react.body": {
+    "message": "Hook useValiValid",
+    "description": "Explore card body"
+  },
+  "homepage.explore.vue.body": {
+    "message": "Composable useValiValid",
+    "description": "Explore card body"
+  },
+  "homepage.explore.svelte.body": {
+    "message": "Stores + runes",
+    "description": "Explore card body"
+  },
+  "homepage.explore.angular.body": {
+    "message": "Puente a Reactive Forms",
+    "description": "Explore card body"
+  },
+  "homepage.explore.title": {
+    "message": "Explorá los docs",
+    "description": "Explore the docs section title"
+  },
+  "homepage.features.severity.title": {
+    "message": "Severity",
+    "description": "Feature card title"
+  },
+  "homepage.features.severity.body": {
+    "message": "Warnings no bloqueantes conviven con errores bloqueantes, desde el mismo llamado a parse.",
+    "description": "Feature card body"
+  },
+  "homepage.features.rulesets.title": {
+    "message": "RuleSets",
+    "description": "Feature card title"
+  },
+  "homepage.features.rulesets.body": {
+    "message": "Etiquetá checks y validá solo un subconjunto por llamada — pensado para wizards de varios pasos.",
+    "description": "Feature card body"
+  },
+  "homepage.features.dates.title": {
+    "message": "Fechas con zona horaria real",
+    "description": "Feature card title"
+  },
+  "homepage.features.dates.body": {
+    "message": "minAge()/isWeekday()/dateBetween() aceptan una zona horaria IANA real.",
+    "description": "Feature card body"
+  },
+  "homepage.features.rfc7807.title": {
+    "message": "Errores RFC 7807",
+    "description": "Feature card title"
+  },
+  "homepage.features.rfc7807.body": {
+    "message": "Cualquier adaptador de servidor puede devolver un cuerpo ProblemDetails estándar.",
+    "description": "Feature card body"
+  },
+  "homepage.features.i18n.title": {
+    "message": "i18n — 5 locales",
+    "description": "Feature card title"
+  },
+  "homepage.features.i18n.body": {
+    "message": "en/es/pt/fr/de, más un DisplayNameResolver para nombres de campo en los mensajes.",
+    "description": "Feature card body"
+  },
+  "homepage.features.zerodeps.title": {
+    "message": "Cero dependencias",
+    "description": "Feature card title"
+  },
+  "homepage.features.zerodeps.body": {
+    "message": "El paquete core no trae ninguna dependencia en tiempo de ejecución.",
+    "description": "Feature card body"
+  },
+  "homepage.features.asyncsafe.title": {
+    "message": "Validación async segura",
+    "description": "Feature card title"
+  },
+  "homepage.features.asyncsafe.body": {
+    "message": "Los adaptadores de framework evitan que un check async lento pise un resultado más nuevo.",
+    "description": "Feature card body"
+  },
+  "homepage.features.agnostic.title": {
+    "message": "Core agnóstico de framework",
+    "description": "Feature card title"
+  },
+  "homepage.features.agnostic.body": {
+    "message": "Un solo motor, 4 adaptadores de frontend de primera parte construidos sobre el mismo FormController.",
+    "description": "Feature card body"
+  },
+  "homepage.features.nested.title": {
+    "message": "Composición anidada",
+    "description": "Feature card title"
+  },
+  "homepage.features.nested.body": {
+    "message": "vv.object()/vv.array() se componen en schemas profundamente anidados y completamente tipados.",
+    "description": "Feature card body"
+  },
+  "homepage.features.serveradapters.title": {
+    "message": "6 adaptadores de servidor",
+    "description": "Feature card title"
+  },
+  "homepage.features.serveradapters.body": {
+    "message": "Express, Fastify, Koa, Hapi, el http de Node, y NestJS, todos de primera parte.",
+    "description": "Feature card body"
+  },
+  "homepage.finalCta.title": {
+    "message": "¿Todo listo para validar?",
+    "description": "Final CTA section heading"
+  },
+  "homepage.finalCta.body": {
+    "message": "Una instalación. Cero dependencias. Todo el poder de validación.",
+    "description": "Final CTA section subtext"
+  },
+  "homepage.finalCta.cta": {
+    "message": "Arrancá →",
+    "description": "Final CTA button label"
+  },
+  "homepage.hero.code.comment": {
+    "message": "// { email: ['El formato de correo electrónico no es válido.'], password: [...] }",
+    "description": "Comment line inside the hero code panel showing the shape of a validation error (translate the error message text, keep it as a JS comment)"
+  },
+  "homepage.hero.copyButton.copied": {
+    "message": "✓ Copiado",
+    "description": "Hero copy-button label after a successful copy"
+  },
+  "homepage.hero.copyButton.copy": {
+    "message": "⧉ Copiar",
+    "description": "Hero copy-button default label"
+  },
+  "homepage.hero.versionPill": {
+    "message": "v4.7.4 · 60+ validadores · 0 deps",
+    "description": "Hero version/stat pill, e.g. 'v4.7.4 · 60+ validators · 0 deps'"
+  },
+  "homepage.hero.tagline": {
+    "message": "Validación de schemas para TypeScript — una API al estilo Zod, 4 adaptadores de frontend de primera parte, 6 adaptadores de servidor de primera parte, cero dependencias en tiempo de ejecución.",
+    "description": "Hero tagline on the homepage"
+  },
+  "homepage.hero.cta.getStarted": {
+    "message": "Arrancá →",
+    "description": "Hero primary CTA button"
+  },
+  "homepage.hero.cta.npmPackage": {
+    "message": "paquete npm",
+    "description": "Hero secondary CTA button linking to the npm package"
+  },
+  "homepage.hero.code.errorMessage": {
+    "message": "El formato de correo electrónico no es válido.",
+    "description": "Error-message string shown in the hero error callout under the code panel (matches the email validator message)"
+  },
+  "homepage.quickstart.step1.title": {
+    "message": "Instalá",
+    "description": "Quickstart step 1 title"
+  },
+  "homepage.quickstart.step1.body": {
+    "message": "Un solo comando, sin peer deps para el paquete core.",
+    "description": "Quickstart step 1 body"
+  },
+  "homepage.quickstart.step2.title": {
+    "message": "Definí un schema",
+    "description": "Quickstart step 2 title"
+  },
+  "homepage.quickstart.step2.body": {
+    "message": "Type-safe, encadenable, el mismo schema funciona tanto en el cliente como en el servidor.",
+    "description": "Quickstart step 2 body"
+  },
+  "homepage.quickstart.step3.title": {
+    "message": "Validá",
+    "description": "Quickstart step 3 title"
+  },
+  "homepage.quickstart.step3.body": {
+    "message": "`safeParse()` nunca lanza — siempre devuelve un resultado tipado.",
+    "description": "Quickstart step 3 body"
+  },
+  "homepage.quickstart.title": {
+    "message": "Arrancando en 3 pasos",
+    "description": "Quickstart section title"
+  },
+  "homepage.serverAdapters.title": {
+    "message": "6 adaptadores de servidor, de primera parte",
+    "description": "Server adapters section title"
+  },
+  "homepage.stats.validators": {
+    "message": "Validadores",
+    "description": "Stat-bar label for the validators count"
+  },
+  "homepage.stats.locales": {
+    "message": "Locales",
+    "description": "Stat-bar label for the locales count"
+  },
+  "homepage.stats.adapters": {
+    "message": "Adaptadores de frontend + servidor",
+    "description": "Stat-bar label for frontend + server adapters count"
+  },
+  "homepage.stats.dependencies": {
+    "message": "Dependencias",
+    "description": "Stat-bar label for the dependencies count"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página ha fallado.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Volver al principio",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archivo",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archivo",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegación por la página de la lista de blogs ",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Entradas más recientes",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Entradas más antiguas",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Barra de paginación de publicaciones del blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Publicación más reciente",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Publicación más antigua",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver Todas las Etiquetas",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo del sistema",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo oscuro",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Cambiar entre modo oscuro y claro (actualmente {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Rastro de navegación",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Página del documento",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Siguiente",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Un documento etiquetado|{count} documentos etiquetados",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} con \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versión: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta es la documentación sin publicar para {siteTitle}, versión {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta es la documentación para {siteTitle} {versionLabel}, que ya no se mantiene activamente.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para la documentación actualizada, vea {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "última versión",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Enlace directo al {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " en {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " por {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última actualización{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versiones",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Página No Encontrada",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Cerrar",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "precaución",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "peligro",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "información",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "nota",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "consejo",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "aviso",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegación de publicaciones recientes",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Ampliar la categoría '{label}' de la barra lateral",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Colapsar categoría '{label}' de la barra lateral",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se abre en una nueva pestaña)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Idiomas",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "No pudimos encontrar lo que buscaba.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Comuníquese con el dueño del sitio que le proporcionó la URL original y hágale saber que su vínculo está roto.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "En esta página",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Leer Más",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Leer más acerca de {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Lectura de un minuto|{readingTime} min de lectura",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar ajuste de palabras",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página de Inicio",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Colapsar barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Colapsar barra lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barra lateral de Documentos",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Cerrar barra de lateral",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Volver al menú principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar barra lateral",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir el menú desplegable",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Contraer el menú desplegable",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir barra lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "No results"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "See all results outside \"{context}\""
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "See all results within \"{context}\""
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "See all results"
+  },
+  "theme.SearchBar.label": {
+    "message": "Search",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Search the documentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document found|{count} documents found",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No documents were found",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Una publicación|{count} publicaciones",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} etiquetados con \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos los autores",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Este autor aún no ha escrito ninguna publicación.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página sin clasificar",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página está sin clasificar. Los motores de búsqueda no la indexaran, y solo los usuarios con el enlace directo podrán acceder a esta.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página en borrador",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página es un borrador. Solo será visible en desarrollo y será excluida de la compilación de producción.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 artículo|{count} artículos",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Intente de nuevo",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Saltar al contenido principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Etiquetas",
+    "description": "The title of the tag list page"
+  }
+}

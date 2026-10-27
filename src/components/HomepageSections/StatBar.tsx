@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import {useEffect, useRef, useState} from 'react';
+import Translate from '@docusaurus/Translate';
 import styles from './styles.module.css';
 import useCountUp from './useCountUp';
 
@@ -31,20 +32,28 @@ export default function StatBar(): ReactNode {
     <div className={styles.statBar} ref={barRef}>
       <div className={styles.statItem}>
         <div className={styles.statValue}>{validators}+</div>
-        <div className={styles.statLabel}>Validators</div>
+        <div className={styles.statLabel}>
+          <Translate id="homepage.stats.validators" description="Stat-bar label for the validators count">Validators</Translate>
+        </div>
       </div>
       <div className={styles.statItem}>
         <div className={styles.statValue}>{locales}</div>
-        <div className={styles.statLabel}>Locales</div>
+        <div className={styles.statLabel}>
+          <Translate id="homepage.stats.locales" description="Stat-bar label for the locales count">Locales</Translate>
+        </div>
       </div>
       <div className={styles.statItem}>
         <div className={styles.statValue}>{frontendAdapters} + {serverAdapters}</div>
-        <div className={styles.statLabel}>Frontend + Server adapters</div>
+        <div className={styles.statLabel}>
+          <Translate id="homepage.stats.adapters" description="Stat-bar label for frontend + server adapters count">Frontend + Server adapters</Translate>
+        </div>
       </div>
       <div className={styles.statItem}>
         {/* "0" has nothing to count up to — already correct at rest, no animation needed. */}
         <div className={styles.statValue}>0</div>
-        <div className={styles.statLabel}>Dependencies</div>
+        <div className={styles.statLabel}>
+          <Translate id="homepage.stats.dependencies" description="Stat-bar label for the dependencies count">Dependencies</Translate>
+        </div>
       </div>
     </div>
   );

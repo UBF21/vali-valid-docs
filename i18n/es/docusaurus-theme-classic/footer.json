@@ -1,0 +1,58 @@
+{
+  "link.title.Docs": {
+    "message": "Docs",
+    "description": "The title of the footer links column with title=Docs in the footer"
+  },
+  "link.title.Packages": {
+    "message": "Packages",
+    "description": "The title of the footer links column with title=Packages in the footer"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Getting Started",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
+  },
+  "link.item.label.Core": {
+    "message": "Core",
+    "description": "The label of footer link with label=Core linking to /docs/core/guides/quickstart"
+  },
+  "link.item.label.React": {
+    "message": "React",
+    "description": "The label of footer link with label=React linking to /docs/adapters/react/guides/quickstart"
+  },
+  "link.item.label.Vue": {
+    "message": "Vue",
+    "description": "The label of footer link with label=Vue linking to /docs/adapters/vue/guides/quickstart"
+  },
+  "link.item.label.Svelte": {
+    "message": "Svelte",
+    "description": "The label of footer link with label=Svelte linking to /docs/adapters/svelte/guides/quickstart"
+  },
+  "link.item.label.Angular": {
+    "message": "Angular",
+    "description": "The label of footer link with label=Angular linking to /docs/adapters/angular/guides/quickstart"
+  },
+  "link.item.label.vali-valid": {
+    "message": "vali-valid",
+    "description": "The label of footer link with label=vali-valid linking to https://www.npmjs.com/package/vali-valid"
+  },
+  "link.item.label.vali-valid-react": {
+    "message": "vali-valid-react",
+    "description": "The label of footer link with label=vali-valid-react linking to https://www.npmjs.com/package/vali-valid-react"
+  },
+  "link.item.label.vali-valid-vue": {
+    "message": "vali-valid-vue",
+    "description": "The label of footer link with label=vali-valid-vue linking to https://www.npmjs.com/package/vali-valid-vue"
+  },
+  "link.item.label.vali-valid-svelte": {
+    "message": "vali-valid-svelte",
+    "description": "The label of footer link with label=vali-valid-svelte linking to https://www.npmjs.com/package/vali-valid-svelte"
+  },
+  "link.item.label.vali-valid-angular": {
+    "message": "vali-valid-angular",
+    "description": "The label of footer link with label=vali-valid-angular linking to https://www.npmjs.com/package/vali-valid-angular"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 Vali-Valid.",
+    "description": "The footer copyright"
+  }
+}
